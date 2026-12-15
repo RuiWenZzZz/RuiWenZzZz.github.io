@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360" stroke-linejoin="round" stroke-linecap="round"><title>A number crossing a time-reversal line is complex conjugated</title>
+<path fill="#1d3fc4" d="M0 0H480V360H0Z"/>
+<path d="M0 0H240V360H0Z" fill="#fff" fill-opacity="0.1"/>
+<circle cx="112" cy="180" r="88" fill="#fff" stroke="#fff" stroke-width="1.8" fill-opacity="0.1"/>
+<path d="M24 180H200M112 92V268" fill="none" stroke="#fff" stroke-width="1.2" stroke-opacity="0.5"/>
+<path d="M150 180 150 178.3 149.9 176.6 149.7 175 149.4 173.3 149.1 171.7 148.7 170 148.2 168.4 147.6 166.8 147 165.3 146.3 163.7 145.6 162.2 144.8 160.8 143.9 159.3 142.9 157.9 141.9 156.6 140.9 155.3" fill="none" stroke="#fff" stroke-width="2.2"/>
+<path d="M137.7 151.4 140.2 162.3 147.9 156Z" fill="#fff"/>
+<path d="M112 180 166.2 110.7" fill="none" stroke="#fff" stroke-width="3"/>
+<circle cx="112" cy="180" r="3.5" fill="#fff"/>
+<circle cx="166.2" cy="110.7" r="8.5" fill="#fff"/>
+<circle cx="368" cy="180" r="88" fill="#fff" stroke="#fff" stroke-width="1.8" fill-opacity="0.1"/>
+<path d="M280 180H456M368 92V268" fill="none" stroke="#fff" stroke-width="1.2" stroke-opacity="0.5"/>
+<path d="M422.2 119.7V239.3" fill="none" stroke="#fff" stroke-width="1.8" stroke-dasharray="1 6"/>
+<circle cx="422.2" cy="110.7" r="6.5" fill="#1d3fc4" stroke="#fff" stroke-width="1.8"/>
+<path d="M406 180 406 181.7 405.9 183.4 405.7 185 405.4 186.7 405.1 188.3 404.7 190 404.2 191.6 403.6 193.2 403 194.7 402.3 196.3 401.6 197.8 400.8 199.2 399.9 200.7 398.9 202.1 397.9 203.4 396.9 204.7" fill="none" stroke="#fff" stroke-width="2.2"/>
+<path d="M393.7 208.6 403.9 204 396.2 197.7Z" fill="#fff"/>
+<path d="M368 180 422.2 249.3" fill="none" stroke="#fff" stroke-width="3"/>
+<circle cx="368" cy="180" r="3.5" fill="#fff"/>
+<circle cx="422.2" cy="249.3" r="8.5" fill="#fff"/>
+<g fill="#fff" transform="translate(170.2 93.7) scale(0.0290)"><g transform="scale(1,-1)"><g><g><path d="M438 172L405 172C373 88 351 72 280 72L126 72L126 75L477 440L481 467L115 467L79 313L110 313C130 380 141 398 205 398L368 398L368 395L17 29L13 0L393 0Z"/></g></g></g></g>
+<g fill="#fff" transform="translate(428.2 280.3) scale(0.0290)"><g transform="scale(1,-1)"><g><g><g><path d="M438 172L405 172C373 88 351 72 280 72L126 72L126 75L477 440L481 467L115 467L79 313L110 313C130 380 141 398 205 398L368 398L368 395L17 29L13 0L393 0Z"/></g><g transform="translate(526,363) scale(0.707)"><path d="M468 345C468 366 452 388 431 388C424 388 417 386 408 382C381 365 353 311 279 272C279 343 309 415 309 447C309 469 289 482 270 482C251 482 231 469 231 447C231 415 261 342 261 271C203 302 157 364 128 382C120 386 112 388 105 388C84 388 68 366 68 345C68 334 76 322 89 314C118 297 196 286 250 256C196 225 121 215 93 199C78 190 71 174 71 159C71 142 85 127 109 127C119 127 128 130 137 135C159 147 208 212 261 242C261 172 231 103 231 72C231 50 251 34 270 34C289 34 309 50 309 72C309 103 279 172 279 242C358 197 384 126 426 126C451 126 466 145 466 166C466 178 459 190 444 198C417 215 351 218 286 256C360 298 420 298 445 313C460 321 468 334 468 345Z"/></g></g></g></g></g>
+<path d="M240 0V360" fill="none" stroke="#ff7a66" stroke-width="6" stroke-linecap="butt"/>
+<path d="M214 180 258 180" fill="none" stroke="#fff" stroke-width="2.6"/>
+<path d="M268 180 255.5 173.8 255.5 186.2Z" fill="#fff"/>
+<g fill="#fff" transform="translate(254 42) scale(0.0270)"><g transform="scale(1,-1)"><g><g><g><path d="M232 0L317 0L317 585L520 585L520 657L30 657L30 585L232 585Z"/></g></g></g></g></g>
+</svg>

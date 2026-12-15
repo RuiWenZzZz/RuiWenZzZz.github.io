@@ -1,0 +1,12 @@
+{%- comment -%} Lists every PDF in the notes folder. Underscores in a file name become spaces. {%- endcomment -%}
+{%- assign pdfs = site.static_files | where: "extname", ".pdf" | where_exp: "f", "f.path contains '/notes/'" | sort: "basename" -%}
+<h2 id="notes">Notes</h2>
+{% if pdfs.size > 0 -%}
+<ul>
+{%- for f in pdfs %}
+<li><a href="{{ f.path | relative_url }}">{{ f.basename | replace: "_", " " | escape }}</a> PDF</li>
+{%- endfor %}
+</ul>
+{%- else -%}
+<p>No notes posted yet.</p>
+{%- endif %}

@@ -1,0 +1,25 @@
+---
+layout: default
+---
+<main class="wrap papers">
+{% for p in site.data.papers %}
+{%- if p.arxiv %}{% assign url = "https://arxiv.org/abs/" | append: p.arxiv %}{% else %}{% assign url = p.link %}{% endif %}
+<article id="{{ p.id }}">
+{%- if p.picture %}
+<figure>
+<img src="{{ p.picture | prepend: '/pictures/' | relative_url }}" alt="{{ p.alt | escape }}" width="480" height="360"{% if forloop.index > 2 %} loading="lazy"{% endif %}>
+<figcaption>{{ p.caption }}</figcaption>
+</figure>
+{%- endif %}
+<div>
+<h2><a href="{{ url }}">{{ p.title }}</a></h2>
+{% if p.authors %}<p class="authors">{{ p.authors }}</p>{% endif %}
+{{ p.summary | markdownify }}
+<p class="refs"><span>{{ p.date }}</span>
+{%- if p.source %} <span>{{ p.source }}</span>{% endif %}
+{%- if p.journal %} <a href="https://doi.org/{{ p.doi }}">{{ p.journal }}</a>{% endif %}
+{%- if p.arxiv %} <a href="{{ url }}">arXiv:{{ p.arxiv }}</a>{% endif %}</p>
+</div>
+</article>
+{% endfor %}
+</main>

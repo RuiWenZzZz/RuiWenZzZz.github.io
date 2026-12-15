@@ -1,0 +1,10 @@
+{%- assign cv = site.static_files | where: "path", "/cv.pdf" | first -%}
+<div class="hero">
+<div>
+<h1>{{ site.title }}</h1>
+<p class="position">{{ page.position }}</p>
+<p class="intro">{{ page.intro }}</p>
+<p class="links">{% if cv %}<a href="{{ cv.path | relative_url }}">CV</a>{% endif %}<a href="{{ page.scholar }}">Google Scholar</a><a href="{{ page.inspire }}">INSPIRE-HEP</a><a href="{{ page.oxford }}">Oxford page</a></p>
+</div>
+{% include sandwich.svg %}
+</div>

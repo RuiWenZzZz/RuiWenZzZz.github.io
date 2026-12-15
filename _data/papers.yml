@@ -1,0 +1,175 @@
+# The Papers page is built from this list, newest first.
+#
+# To add a paper, copy an entry, paste it at the top and change the text.
+#   id       short name for links to the paper, such as /papers/#qca
+#   arxiv    keep the quotes, or zeros at the end of the number get lost
+#   journal, doi, link    optional
+#   picture  optional: upload the file to the "pictures" folder and write its name here
+#   caption  the line under the picture
+#   alt      what the picture shows, for readers who cannot see it
+
+- id: mixed-and-gapless
+  title: "Mixed-State and Gapless Topological Phases: a Unified Framework"
+  authors: with Alison Warman, Francisco Divi, Dominic V. Else and Sakura Schafer-Nameki
+  date: December 2026
+  arxiv: "2612.02573"
+  summary: >-
+    Gapless phases and phases of mixed states look like different problems. We propose
+    that the same data describe both: a condensable algebra in the symmetry topological
+    field theory (SymTFT) of the microscopic symmetry. This gives a one-to-one
+    correspondence between them, in any dimension and for non-invertible symmetries too. It matches the known
+    classifications in 1+1 and 2+1 dimensions, and extends the latter to
+    symmetry-enriched mixed topological orders.
+  picture: mixed-and-gapless.svg
+  caption: One algebra (coral), with a gapless boundary above and a maximally mixed one below.
+  alt: >-
+    A topological bulk Z(C) between a symmetry boundary C and a coral interface A. To the
+    right of the interface the bulk splits in two. The upper part ends on a boundary
+    covered in waves, labelled gapless, the lower part on one covered in static, labelled mixed.
+
+- id: qca
+  title: "Non-Invertible Symmetries on Tensor-Product Hilbert Spaces and Quantum Cellular Automata"
+  authors: with Kansei Inamura and Sakura Schafer-Nameki
+  date: May 2026
+  arxiv: "2605.15194"
+  summary: >-
+    Many non-invertible symmetries cannot act exactly on a lattice system whose Hilbert
+    space is a tensor product of sites. They can if their fusion rules only need to hold
+    up to quantum cellular automata (QCAs), such as a lattice translation. We realize
+    every weakly integral fusion category in this way. We also show, under physical
+    assumptions on defects, that the category determines the indices of the QCAs, up to
+    redefining the symmetry operators.
+  picture: qca.svg
+  caption: Applied twice, the Ising duality operator shifts the whole chain by one site.
+  alt: >-
+    Three rows of lattice sites connected by lines that pass through two horizontal bands,
+    each labelled D sigma. Each band shifts the lines by half a site, so a highlighted site
+    ends up one site to the left. Below, the formula D sigma squared equals T times 1 plus D f.
+
+- id: time-reversal
+  title: "Categorical Time-Reversal Symmetries"
+  authors: with Sakura Schafer-Nameki
+  date: March 2026
+  arxiv: "2603.28720"
+  summary: >-
+    Time reversal is anti-unitary: it complex conjugates the numbers it acts on. We show
+    that symmetries of this kind, including non-invertible ones, are described by a class
+    of fusion categories over the real numbers that we call Galois-real. Their module
+    categories classify gapped phases in 1+1 dimensions, and the symmetries themselves
+    appear as boundary conditions of a SymTFT enriched by time reversal.
+  picture: time-reversal.svg
+  caption: A number that crosses a time-reversal line comes out complex conjugated.
+  alt: >-
+    Two complex planes on either side of a vertical coral line labelled T. On the left the
+    point z sits above the real axis. An arrow crosses the line, and on the right the point
+    is reflected below the real axis and labelled z star.
+
+- id: fusion-2-categories
+  title: "Topological Holography for <span class='nowrap'>2+1-D</span> Gapped and Gapless Phases with Generalized Symmetries"
+  date: March 2025
+  arxiv: "2503.13685"
+  summary: >-
+    In 2+1 dimensions, symmetry defects can be surfaces, lines and points, which together
+    form a fusion 2-category. Using the SymTFT in 3+1 dimensions, I construct gapped
+    phases with such symmetries and show that the SymTFT captures the complete topological
+    skeleton of a gapless phase. One example is an intrinsically gapless
+    symmetry-protected topological phase (SPT) whose symmetry is non-invertible and
+    becomes an anomalous <span class="nowrap">2-group</span> at low energy.
+  picture: fusion-2-categories.svg
+  caption: Surface, line and point defects in the bulk, stretched between the symmetry and the phase.
+  alt: >-
+    A three-dimensional bulk between a white face labelled symmetry C and a coral face
+    labelled 2+1D phase. A wavy sheet stretches between the two faces, a line runs along
+    the sheet, and a point sits on the line.
+
+- id: string-condensation
+  title: "String condensation and topological holography for 2+1D gapless SPT"
+  date: August 2024
+  arxiv: "2408.05801"
+  summary: >-
+    Anyon condensation in 2+1 dimensions underlies the holographic description of
+    1+1-dimensional phases. One dimension up, its role should be played by the
+    condensation of strings. I show that a class of string condensations in
+    3+1-dimensional topological orders is exactly dual to 2+1-dimensional gapless SPTs.
+    This classifies symmetric phases without topological order, both gapped and gapless.
+  picture: string-condensation.svg
+  caption: Flux strings, each bound to an SPT string, condense and can end on the boundary.
+  alt: >-
+    Arches of beaded string rise from a coral plane labelled 2+1D gapless SPT, and two
+    closed loops of the same string float above it. The strings are labelled m n S phi of n.
+
+- id: fermions
+  title: "Topological holography for fermions"
+  authors: with Weicheng Ye and Andrew C. Potter
+  date: April 2024
+  arxiv: "2404.19004"
+  summary: >-
+    Topological holography describes the symmetry of a system by a topological order in
+    one dimension higher. We extend it to fermions in 1+1 dimensions: a local fermion on
+    the reference boundary allows fermionic anyons to condense there. This reproduces the
+    classification, edge modes and stacking rules of fermionic SPTs, and leads to a new
+    intrinsically gapless SPT with an emergent fermionic anomaly.
+  picture: fermions.svg
+  caption: A fermion line runs from a local fermion to the Majorana mode between a trivial and a Kitaev phase.
+  alt: >-
+    A twisted ribbon labelled f runs through the bulk. It starts at a point labelled c on
+    the reference boundary and ends at a point labelled gamma on the physical boundary,
+    where a white half labelled trivial meets a coral half labelled Kitaev.
+
+- id: classification
+  title: "Classification of 1+1D gapless symmetry protected phases via topological holography"
+  authors: with Andrew C. Potter
+  date: October 2023
+  arxiv: "2311.00050"
+  journal: "Phys. Rev. B 111, 115161 (2025)"
+  doi: 10.1103/PhysRevB.111.115161
+  summary: >-
+    We classify gapless SPTs of bosons in 1+1 dimensions. They are in one-to-one
+    correspondence with partial anyon condensations in a 2+1-dimensional gauge theory that
+    keep the symmetry unbroken. What remains after the condensation is a twisted gauge theory, and its twist
+    is the anomaly that emerges at low energy. The phase is intrinsically gapless exactly
+    when this anomaly is nontrivial.
+  picture: classification.svg
+  caption: >-
+    Condensations of the Z<sub>4</sub> gauge theory. Filled dots are gapped phases, and the
+    intrinsically gapless SPT (coral) borders only one of them.
+  alt: >-
+    A diagram of condensable algebras of the Z4 gauge theory ordered by inclusion. The
+    algebra 1 plus e squared m squared, in coral, is connected only to 1 below it and to
+    the algebra generated by e squared and m squared above it.
+
+- id: bulk-boundary
+  title: "Bulk-boundary correspondence for intrinsically-gapless SPTs from group cohomology"
+  authors: with Andrew C. Potter
+  date: August 2022
+  arxiv: "2208.09001"
+  journal: "Phys. Rev. B 107, 245127 (2023)"
+  doi: 10.1103/PhysRevB.107.245127
+  summary: >-
+    Intrinsically gapless SPTs have edge states that no gapped phase with the same
+    symmetry and dimension could have. They arise when the symmetry is anomalous at low
+    energy although the microscopic one is not. We construct lattice models for them from
+    group cohomology, and connect the edge states directly to the emergent anomaly by
+    gauging the part of the symmetry that acts only on gapped degrees of freedom.
+  picture: bulk-boundary.svg
+  caption: A gapless chain with Z<sub>4</sub> symmetry. The square of the symmetry acts only on the two end spins.
+  alt: >-
+    A chain of sites with arcs connecting the sites in the bulk. The two end sites are
+    large and coral, and the formula U squared equals sigma z 1 sigma z L is joined to them.
+
+- id: thesis
+  title: "On gapless topological phases and their holographic duals"
+  date: November 2025
+  link: https://open.library.ubc.ca/collections/24/items/1.0450812
+  source: PhD thesis, University of British Columbia
+  summary: >-
+    The thesis develops a framework for gapless phases. A phase has a local part, its
+    low-energy operators, and a global part, its topological defects, and a symmetry acts
+    through a functor into the latter. Later chapters construct and classify gapless SPTs,
+    and use topological holography to study phases with generalized symmetries.
+  picture: thesis.svg
+  caption: A functor sends each symmetry defect to a topological defect of the phase.
+  alt: >-
+    Two discs joined by an arrow labelled F. The left disc, labelled S, shows a network of
+    white lines on a lattice. The right disc, labelled Q, shows the same network in coral
+    on a background of waves.

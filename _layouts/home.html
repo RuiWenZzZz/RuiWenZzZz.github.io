@@ -1,0 +1,8 @@
+---
+layout: default
+---
+{%- assign photo = site.static_files | where: "path", "/photo.jpg" | first -%}
+<main class="wrap rows">
+{% if photo %}<img class="photo" src="{{ photo.path | relative_url }}" alt="{{ site.title }}">{% endif %}
+{{ content }}
+</main>
