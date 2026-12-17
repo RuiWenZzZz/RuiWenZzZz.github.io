@@ -6,6 +6,7 @@
 {%- assign home = false %}{% if page.url == "/" or page.url == "/index.html" %}{% assign home = true %}{% endif %}
 <title>{% unless home %}{{ page.title }} – {% endunless %}{{ site.title }}</title>
 <meta name="description" content="{{ page.description | default: site.description }}">
+<meta name="google-site-verification" content="2jXyEdVE7fXbniEAmbFQgQkHwEs_mD1zmWklk0tN5VI">
 <meta name="theme-color" content="#1d3fc4" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#1b2f86" media="(prefers-color-scheme: dark)">
 <meta property="og:title" content="{% unless home %}{{ page.title }} – {% endunless %}{{ site.title }}">
