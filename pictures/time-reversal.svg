@@ -1,5 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360" stroke-linejoin="round" stroke-linecap="round"><title>A number crossing a time-reversal line is complex conjugated</title>
-<path fill="#1d3fc4" d="M0 0H480V360H0Z"/>
+<style>@media(prefers-color-scheme:dark){.b{fill:#1b2f86}}</style>
+<path class="b" fill="#1d3fc4" d="M0 0H480V360H0Z"/>
 <path d="M0 0H240V360H0Z" fill="#fff" fill-opacity="0.1"/>
 <circle cx="112" cy="180" r="88" fill="#fff" stroke="#fff" stroke-width="1.8" fill-opacity="0.1"/>
 <path d="M24 180H200M112 92V268" fill="none" stroke="#fff" stroke-width="1.2" stroke-opacity="0.5"/>
@@ -11,7 +12,7 @@
 <circle cx="368" cy="180" r="88" fill="#fff" stroke="#fff" stroke-width="1.8" fill-opacity="0.1"/>
 <path d="M280 180H456M368 92V268" fill="none" stroke="#fff" stroke-width="1.2" stroke-opacity="0.5"/>
 <path d="M422.2 119.7V239.3" fill="none" stroke="#fff" stroke-width="1.8" stroke-dasharray="1 6"/>
-<circle cx="422.2" cy="110.7" r="6.5" fill="#1d3fc4" stroke="#fff" stroke-width="1.8"/>
+<circle cx="422.2" cy="110.7" r="6.5" class="b" fill="#1d3fc4" stroke="#fff" stroke-width="1.8"/>
 <path d="M406 180 406 181.7 405.9 183.4 405.7 185 405.4 186.7 405.1 188.3 404.7 190 404.2 191.6 403.6 193.2 403 194.7 402.3 196.3 401.6 197.8 400.8 199.2 399.9 200.7 398.9 202.1 397.9 203.4 396.9 204.7" fill="none" stroke="#fff" stroke-width="2.2"/>
 <path d="M393.7 208.6 403.9 204 396.2 197.7Z" fill="#fff"/>
 <path d="M368 180 422.2 249.3" fill="none" stroke="#fff" stroke-width="3"/>

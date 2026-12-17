@@ -1,5 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360" stroke-linejoin="round" stroke-linecap="round"><title>The Ising duality operator applied twice is a translation</title>
-<path fill="#1d3fc4" d="M0 0H480V360H0Z"/>
+<style>@media(prefers-color-scheme:dark){.b{fill:#1b2f86}}</style>
+<path class="b" fill="#1d3fc4" d="M0 0H480V360H0Z"/>
 <path d="M0 191H480V241H0Z" fill="#fff" fill-opacity="0.17"/>
 <path d="M0 83H480V133H0Z" fill="#fff" fill-opacity="0.17"/>
 <path d="M-40 270 -40 241 -68 191 -68 162 -68 133 -96 83 -96 54M16 270 16 241 -12 191 -12 162 -12 133 -40 83 -40 54M72 270 72 241 44 191 44 162 44 133 16 83 16 54M128 270 128 241 100 191 100 162 100 133 72 83 72 54M184 270 184 241 156 191 156 162 156 133 128 83 128 54M240 270 240 241 212 191 212 162 212 133 184 83 184 54M352 270 352 241 324 191 324 162 324 133 296 83 296 54M408 270 408 241 380 191 380 162 380 133 352 83 352 54M464 270 464 241 436 191 436 162 436 133 408 83 408 54M520 270 520 241 492 191 492 162 492 133 464 83 464 54M576 270 576 241 548 191 548 162 548 133 520 83 520 54" fill="none" stroke="#fff" stroke-width="2" stroke-opacity="0.75"/>
@@ -29,7 +30,7 @@
 <circle cx="352" cy="54" r="7" fill="#fff"/>
 <circle cx="408" cy="54" r="7" fill="#fff"/>
 <circle cx="464" cy="54" r="7" fill="#fff"/>
-<circle cx="296" cy="54" r="8" fill="#1d3fc4" stroke="#ff7a66" stroke-width="2.4"/>
+<circle cx="296" cy="54" r="8" class="b" fill="#1d3fc4" stroke="#ff7a66" stroke-width="2.4"/>
 <path d="M284 37 258 37" fill="none" stroke="#ff7a66" stroke-width="2.4"/>
 <path d="M250 37 260 42 260 32Z" fill="#ff7a66"/>
 <g fill="#fff" transform="translate(261.1 28) scale(0.0210)"><g transform="scale(1,-1)"><g><g><path d="M628 484L658 657L121 657L80 484L112 484C156 593 167 618 278 618L335 618L236 131C217 40 203 30 119 30L113 0L398 0L404 30C319 30 307 40 326 131L425 618L482 618C593 618 597 593 597 484Z"/></g></g></g></g>

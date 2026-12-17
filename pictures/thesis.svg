@@ -1,5 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360" stroke-linejoin="round" stroke-linecap="round"><title>A symmetry-enriched phase as a functor</title>
-<path fill="#1d3fc4" d="M0 0H480V360H0Z"/>
+<style>@media(prefers-color-scheme:dark){.b{fill:#1b2f86}}</style>
+<path class="b" fill="#1d3fc4" d="M0 0H480V360H0Z"/>
 <clipPath id="r"><circle cx="368" cy="160" r="92"/></clipPath><clipPath id="l"><circle cx="112" cy="160" r="92"/></clipPath>
 <circle cx="112" cy="160" r="92" fill="#fff" fill-opacity="0.14"/>
 <circle cx="368" cy="160" r="92" fill="#fff" fill-opacity="0.14"/>

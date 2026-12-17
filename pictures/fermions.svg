@@ -1,5 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360" stroke-linejoin="round" stroke-linecap="round"><title>A fermion line ending on a local fermion</title>
-<path fill="#1d3fc4" d="M0 0H480V360H0Z"/>
+<style>@media(prefers-color-scheme:dark){.b{fill:#1b2f86}}</style>
+<path class="b" fill="#1d3fc4" d="M0 0H480V360H0Z"/>
 <path d="M40 318 296 318 388 248 388 26 132 26 40 96Z" fill="#fff" fill-opacity="0.1"/>
 <path d="M40 318 296 318 M40 96 296 96 M132 248 388 248 M132 26 388 26" fill="none" stroke="#fff" stroke-width="1.5" stroke-opacity="0.5"/>
 <path d="M40 318 132 248 132 26 40 96Z" fill="#fff" stroke="#fff" stroke-width="1.8" fill-opacity="0.28"/>

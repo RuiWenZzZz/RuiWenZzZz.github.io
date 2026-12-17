@@ -6,22 +6,29 @@
 <p class="intro">{{ page.intro }}</p>
 <p class="links">{% if cv %}<a href="{{ cv.path | relative_url }}">CV</a>{% endif %}<a href="{{ page.scholar }}">Google Scholar</a><a href="{{ page.inspire }}">INSPIRE-HEP</a><a href="{{ page.oxford }}">Oxford page</a></p>
 </div>
-{% include sandwich.svg %}
+<div class="slides">
+{%- assign first = true -%}
+{%- for p in site.data.papers %}{% if p.picture %}
+<a class="slide" href="{{ '/papers/#' | append: p.id | relative_url }}"{% unless first %} hidden{% endunless %}>
+<img src="{{ p.picture | prepend: '/pictures/' | relative_url }}" alt="" width="480" height="360">
+{% if p.formula %}<img src="{{ p.formula | prepend: '/formulas/' | relative_url }}" alt="" width="480" height="64">{% endif %}
+<span>{{ p.title }}</span>
+</a>
+{%- assign first = false -%}
+{% endif %}{% endfor %}
+</div>
 </div>
 <script>
 {
-  // The formula under the diagram: a random one first, then another every few seconds.
+  // The picture in the header: a random paper first, then another every few seconds.
   const seconds = 5;
-  const box = document.querySelector('.sandwich'), all = [...box.querySelectorAll('.formula')];
+  const box = document.querySelector('.slides'), all = [...box.children];
   let now = 0;
-  const show = i => {
-    all[now].classList.remove('on'); all[now].setAttribute('opacity', 0);
-    all[now = i].classList.add('on'); all[now].setAttribute('opacity', 1);
-  };
+  const show = i => { all[now].hidden = true; all[now = i].hidden = false; };
   show(Math.floor(Math.random() * all.length));
-  // Waits while the pointer is on the diagram, and stays still for people who turn off animations.
+  // Waits while someone points at it or has it selected, and stays still for people who turn off animations.
   if (!matchMedia('(prefers-reduced-motion: reduce)').matches) setInterval(() => {
-    if (!document.hidden && !box.matches(':hover')) show((now + 1 + Math.floor(Math.random() * (all.length - 1))) % all.length);
+    if (!document.hidden && !box.matches(':hover, :focus-within')) show((now + 1 + Math.floor(Math.random() * (all.length - 1))) % all.length);
   }, seconds * 1000);
 }
 </script>

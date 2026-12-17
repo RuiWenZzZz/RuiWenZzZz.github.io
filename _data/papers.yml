@@ -5,6 +5,7 @@
 #   arxiv    keep the quotes, or zeros at the end of the number get lost
 #   journal, doi, link    optional
 #   picture  optional: upload the file to the "pictures" folder and write its name here
+#   formula  optional: an image in the "formulas" folder, shown under the picture on the main page
 #   caption  the line under the picture
 #   alt      what the picture shows, for readers who cannot see it
 
@@ -21,6 +22,7 @@
     classifications in 1+1 and 2+1 dimensions, and extends the latter to
     symmetry-enriched mixed topological orders.
   picture: mixed-and-gapless.svg
+  formula: mixed-and-gapless.svg
   caption: One algebra (coral), with a gapless boundary above and a maximally mixed one below.
   alt: >-
     A topological bulk Z(C) between a symmetry boundary C and a coral interface A. To the
@@ -40,6 +42,7 @@
     assumptions on defects, that the category determines the indices of the QCAs, up to
     redefining the symmetry operators.
   picture: qca.svg
+  formula: qca.svg
   caption: Applied twice, the Ising duality operator shifts the whole chain by one site.
   alt: >-
     Three rows of lattice sites connected by lines that pass through two horizontal bands,
@@ -58,6 +61,7 @@
     categories classify gapped phases in 1+1 dimensions, and the symmetries themselves
     appear as boundary conditions of a SymTFT enriched by time reversal.
   picture: time-reversal.svg
+  formula: time-reversal.svg
   caption: A number that crosses a time-reversal line comes out complex conjugated.
   alt: >-
     Two complex planes on either side of a vertical coral line labelled T. On the left the
@@ -76,6 +80,7 @@
     symmetry-protected topological phase (SPT) whose symmetry is non-invertible and
     becomes an anomalous <span class="nowrap">2-group</span> at low energy.
   picture: fusion-2-categories.svg
+  formula: fusion-2-categories.svg
   caption: Surface, line and point defects in the bulk, stretched between the symmetry and the phase.
   alt: >-
     A three-dimensional bulk between a white face labelled symmetry C and a coral face
@@ -93,6 +98,7 @@
     3+1-dimensional topological orders is exactly dual to 2+1-dimensional gapless SPTs.
     This classifies symmetric phases without topological order, both gapped and gapless.
   picture: string-condensation.svg
+  formula: string-condensation.svg
   caption: Flux strings, each bound to an SPT string, condense and can end on the boundary.
   alt: >-
     Arches of beaded string rise from a coral plane labelled 2+1D gapless SPT, and two
@@ -110,6 +116,7 @@
     classification, edge modes and stacking rules of fermionic SPTs, and leads to a new
     intrinsically gapless SPT with an emergent fermionic anomaly.
   picture: fermions.svg
+  formula: fermions.svg
   caption: A fermion line runs from a local fermion to the Majorana mode between a trivial and a Kitaev phase.
   alt: >-
     A twisted ribbon labelled f runs through the bulk. It starts at a point labelled c on
@@ -130,6 +137,7 @@
     is the anomaly that emerges at low energy. The phase is intrinsically gapless exactly
     when this anomaly is nontrivial.
   picture: classification.svg
+  formula: classification.svg
   caption: >-
     Condensations of the Z<sub>4</sub> gauge theory. Filled dots are gapped phases, and the
     intrinsically gapless SPT (coral) borders only one of them.
@@ -152,6 +160,7 @@
     group cohomology, and connect the edge states directly to the emergent anomaly by
     gauging the part of the symmetry that acts only on gapped degrees of freedom.
   picture: bulk-boundary.svg
+  formula: bulk-boundary.svg
   caption: A gapless chain with Z<sub>4</sub> symmetry. The square of the symmetry acts only on the two end spins.
   alt: >-
     A chain of sites with arcs connecting the sites in the bulk. The two end sites are
@@ -168,6 +177,7 @@
     through a functor into the latter. Later chapters construct and classify gapless SPTs,
     and use topological holography to study phases with generalized symmetries.
   picture: thesis.svg
+  formula: thesis.svg
   caption: A functor sends each symmetry defect to a topological defect of the phase.
   alt: >-
     Two discs joined by an arrow labelled F. The left disc, labelled S, shows a network of

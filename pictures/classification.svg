@@ -1,11 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360" stroke-linejoin="round" stroke-linecap="round"><title>Condensations of the Z4 gauge theory ordered by inclusion</title>
-<path fill="#1d3fc4" d="M0 0H480V360H0Z"/>
+<style>@media(prefers-color-scheme:dark){.b{fill:#1b2f86}}</style>
+<path class="b" fill="#1d3fc4" d="M0 0H480V360H0Z"/>
 <path d="M240 304 92 194M240 304 240 194M240 304 388 194M92 194 92 84M92 194 240 84M388 194 240 84M388 194 388 84" fill="none" stroke="#fff" stroke-width="2" stroke-opacity="0.7"/>
 <path d="M240 304 240 194 240 84" fill="none" stroke="#ff7a66" stroke-width="4.5"/>
-<circle cx="240" cy="304" r="10" fill="#1d3fc4" stroke="#fff" stroke-width="2.6"/>
-<circle cx="92" cy="194" r="10" fill="#1d3fc4" stroke="#fff" stroke-width="2.6"/>
+<circle cx="240" cy="304" r="10" class="b" fill="#1d3fc4" stroke="#fff" stroke-width="2.6"/>
+<circle cx="92" cy="194" r="10" class="b" fill="#1d3fc4" stroke="#fff" stroke-width="2.6"/>
 <circle cx="240" cy="194" r="15" fill="#ff7a66" stroke="#fff" stroke-width="2.6"/>
-<circle cx="388" cy="194" r="10" fill="#1d3fc4" stroke="#fff" stroke-width="2.6"/>
+<circle cx="388" cy="194" r="10" class="b" fill="#1d3fc4" stroke="#fff" stroke-width="2.6"/>
 <circle cx="92" cy="84" r="11" fill="#fff"/>
 <circle cx="240" cy="84" r="11" fill="#fff"/>
 <circle cx="388" cy="84" r="11" fill="#fff"/>

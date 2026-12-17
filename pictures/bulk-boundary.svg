@@ -1,5 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360" stroke-linejoin="round" stroke-linecap="round"><title>A gapless chain whose symmetry squares to an operator on the two end spins</title>
-<path fill="#1d3fc4" d="M0 0H480V360H0Z"/>
+<style>@media(prefers-color-scheme:dark){.b{fill:#1b2f86}}</style>
+<path class="b" fill="#1d3fc4" d="M0 0H480V360H0Z"/>
 <path d="M90.7 196A149.3 122.5 0 0 1 389.3 196" fill="none" stroke="#fff" stroke-width="1.8" stroke-opacity="0.28"/>
 <path d="M90.7 196A106.7 87.5 0 0 1 304 196M133.3 196A106.7 87.5 0 0 1 346.7 196M176 196A106.7 87.5 0 0 1 389.3 196" fill="none" stroke="#fff" stroke-width="1.8" stroke-opacity="0.4"/>
 <path d="M90.7 196A64 52.5 0 0 1 218.7 196M133.3 196A64 52.5 0 0 1 261.3 196M176 196A64 52.5 0 0 1 304 196M218.7 196A64 52.5 0 0 1 346.7 196M261.3 196A64 52.5 0 0 1 389.3 196" fill="none" stroke="#fff" stroke-width="1.8" stroke-opacity="0.6"/>
