@@ -14,7 +14,10 @@
   const seconds = 5;
   const box = document.querySelector('.sandwich'), all = [...box.querySelectorAll('.formula')];
   let now = 0;
-  const show = i => { all[now].classList.remove('on'); all[now = i].classList.add('on'); };
+  const show = i => {
+    all[now].classList.remove('on'); all[now].setAttribute('opacity', 0);
+    all[now = i].classList.add('on'); all[now].setAttribute('opacity', 1);
+  };
   show(Math.floor(Math.random() * all.length));
   // Waits while the pointer is on the diagram, and stays still for people who turn off animations.
   if (!matchMedia('(prefers-reduced-motion: reduce)').matches) setInterval(() => {
