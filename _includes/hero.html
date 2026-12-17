@@ -8,3 +8,17 @@
 </div>
 {% include sandwich.svg %}
 </div>
+<script>
+{
+  // The formula under the diagram: a random one first, then another every few seconds.
+  const seconds = 5;
+  const box = document.querySelector('.sandwich'), all = [...box.querySelectorAll('.formula')];
+  let now = 0;
+  const show = i => { all[now].classList.remove('on'); all[now = i].classList.add('on'); };
+  show(Math.floor(Math.random() * all.length));
+  // Waits while the pointer is on the diagram, and stays still for people who turn off animations.
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) setInterval(() => {
+    if (!document.hidden && !box.matches(':hover')) show((now + 1 + Math.floor(Math.random() * (all.length - 1))) % all.length);
+  }, seconds * 1000);
+}
+</script>
