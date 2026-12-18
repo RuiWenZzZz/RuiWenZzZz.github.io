@@ -6,7 +6,7 @@ Every change saved here goes live after a minute or two.
 |---|---|
 | Bio and research | Edit `index.md`. |
 | Papers | Edit `_data/papers.yml`: copy an entry, paste it at the top and change the text. Its picture goes in the `pictures` folder, and it also joins the rotating pictures on the main page. |
-| Interactive pages | Each is a file in the `interactive` folder. Its link on the Papers page comes from the `interactive:` line of that paper in `_data/papers.yml`. |
+| Interactive pages | Each is a file in the `interactive` folder. Its link on the Papers page comes from the `interactive:` line of that paper in `_data/papers.yml`. On pages that load `assets/math.js`, formulas are TeX between dollar signs, such as `$D_x^2$`. |
 | Notes | Add a PDF to the `notes` folder. It is listed automatically. |
 | Email | In `_config.yml`, put the address between the quotes after `email:`. |
 | CV | Upload it here as `cv.pdf`. A link appears at the top of the main page. |

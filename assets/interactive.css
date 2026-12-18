@@ -176,3 +176,126 @@ summary{cursor:pointer;min-height:44px;display:list-item;padding-top:.5rem}
 .three{grid-template-columns:.8fr 1.1fr 1.1fr}
 @media(max-width:62rem){.three{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:46rem){.club,#panel-1d .lab,.three{grid-template-columns:minmax(0,1fr)}}
+
+/* ---- Formulas set by math.js ---- */
+@font-face{font-family:"STIX Two Math";src:url(stix-two-math-tex.woff2) format("woff2");font-display:swap}
+math{font-family:"STIX Two Math",math;font-weight:inherit;color:inherit}
+.word{font-family:"STIX Two",serif}
+.eq .gap{margin-right:1em}
+@media(max-width:30rem){.eq .gap{margin-right:.2em}}
+.mhot{color:var(--c1)}
+
+/* ---- Pages with one explorer and no tabs (QCA, time reversal) ---- */
+.tags span{position:absolute;transform:translate(-50%,-50%);white-space:nowrap;font-size:clamp(.95rem,2.1vw,1.125rem);line-height:1.2;text-align:center}
+.solo{margin-bottom:0}
+.solo .pic{margin-top:1rem}
+.under{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.6rem 1.5rem;margin:.75rem 0 .5rem}
+.under .groups{margin:0}
+.under .eq{margin:0;font-size:1.25rem;line-height:1.5}
+.ask{padding-top:0!important}
+.ask .wrap::before{content:"";display:block;border-top:1.5px solid #ffffff80;margin-bottom:1.75rem}
+.ask h2{font-size:1.75rem;margin:0 0 1rem;text-wrap:balance}
+.ask .groups{margin-bottom:1.5rem}
+.picked h2 small{display:block;font-size:1.25rem;font-weight:400;line-height:1.4;letter-spacing:0;margin-top:.5rem}
+.facts{width:100%;border-collapse:collapse}
+.facts th{text-align:left;font-weight:600;padding:.4rem .75rem .4rem 0;border-bottom:2px solid var(--ink)}
+.facts td{padding:.6rem .75rem .6rem 0;border-bottom:1px solid var(--rule);line-height:1.4}
+.facts .hot td{background:var(--tint);box-shadow:-.6rem 0 var(--tint)}
+.facts+.note{margin-top:.9rem}
+
+/* QCA: the chain, the fusion table and the flow picture */
+#dual .band,#flow .band{fill:#fff;fill-opacity:.15}
+.strand{fill:none;stroke:#fff;stroke-opacity:.32;stroke-width:1.6}
+.strand.plain{stroke-opacity:.8;stroke-width:2}
+.strand.hot{stroke:var(--coral);stroke-opacity:1;stroke-width:4;stroke-linejoin:round}
+.strand.run{stroke-dasharray:1;animation:run .8s ease-out both}
+.strand.late{animation-delay:.3s}
+@keyframes run{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@media(prefers-reduced-motion:reduce){.strand.run{animation:none}}
+#dual .site{fill:#fff}
+#dual .hand{fill:none;stroke:#1b2f86;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+#dual .on .site{fill:var(--coral)}
+#dual .on .hand{stroke:#171a2b}
+#dual .wave{fill:var(--band);stroke:#fff;stroke-width:1.8}
+#dual .on .wave{stroke:var(--coral);stroke-width:3.2}
+#dual text{fill:#fff;text-anchor:middle;font-size:18px}
+#dual .hit{fill:transparent}
+#dual .spin{cursor:pointer;outline:none}
+#dual .spin:focus-visible .hit{stroke:#fff;stroke-width:2.5}
+#flow .cell{fill:#fff;fill-opacity:.13}
+#flow .dot{fill:#fff}#flow .dot.hot{fill:var(--coral)}
+.fusion{display:grid;gap:2px}
+.fusion b{display:grid;place-items:center;font-weight:400;font-size:1.0625rem;line-height:1.1;white-space:nowrap;min-height:1.7rem}
+.fusion button{aspect-ratio:1;min-width:0;padding:0;border:0;border-radius:3px;background:#ffffff38;color:#171a2b;font-size:1.25rem;line-height:1}
+.fusion button:hover{background:#ffffff5c}
+.fusion .need,.fusion .need:hover{background:var(--coral)}
+.fusion [aria-selected=true]{outline:3px solid #fff;outline-offset:0;position:relative;z-index:1}
+.fusion.many{gap:1px}
+.fusion.many b{font-size:.875rem;min-height:1.4rem}
+.fusion.many button{font-size:.9375rem;border-radius:2px}
+.fusion+.key{margin-top:1rem}
+#sectors{display:block;width:100%;height:auto;margin-bottom:.5rem}
+#sectors .ink{fill:none;stroke:var(--ink);stroke-width:2}
+#sectors .thin{stroke-width:1.5}
+#sectors .go{fill:none;stroke:var(--soft);stroke-width:1.4}
+#sectors .back{fill:none;stroke:var(--c1);stroke-width:3}
+#sectors .tip{stroke:none}#sectors .go.tip{fill:var(--soft)}#sectors .back.tip{fill:var(--c1)}
+#sectors .qubit{fill:var(--c2)}
+#sectors .lab2{fill:var(--ink);font-size:18px;text-anchor:middle}
+#sectors .coral{fill:var(--c1)}
+@media(max-width:46rem){.ask h2{font-size:1.5rem}}
+@media(max-width:23rem){.eq .nowrap{white-space:normal}}
+
+/* Time reversal: simple objects, the graph of phases, the pentagon and the SymTFT */
+#types{display:grid;gap:.5rem;margin:1rem 0}
+#types button{display:grid;grid-template-columns:8.25rem minmax(0,1fr);align-items:center;gap:.75rem;padding:.6rem .9rem .35rem;text-align:left;border:1.5px solid #ffffff59;border-radius:6px;background:none;line-height:1.4}
+#types button:hover{background:#ffffff14}
+#types button[aria-pressed=true]{background:#ffffff24;border-color:#fff}
+#types b{display:block;font-weight:400;white-space:nowrap}
+#types svg{display:block;width:100%;height:auto}
+#types text{fill:#fff;font-size:17px;font-style:italic;text-anchor:middle}
+#types .cup{fill:none;stroke:#fff;stroke-width:2.4;stroke-linecap:round}
+#types .bar{stroke:#fff;stroke-width:1.3}
+#types circle{fill:#fff}
+#types .num{fill:#171a2b;font-size:18px}#types .up{font-style:normal}
+#types [aria-pressed=true] circle{fill:var(--coral)}
+#tsum{margin:0 0 .25rem}
+#linear{margin-bottom:1.25rem}
+#linear button[aria-pressed=true],#codes button[aria-pressed=true]{background:var(--coral);border-color:var(--coral);color:#171a2b}
+#pentagon .hot,#ptags .hot{color:var(--c1)}
+#ptags .big{font-size:clamp(1.1rem,2.6vw,1.5rem)}
+#penta .line{fill:none;stroke:var(--ink);stroke-width:2.2;stroke-linecap:round}
+#penta .wide{stroke-width:3.2}
+#penta .line.anti{stroke:var(--c1);stroke-width:4}
+#penta text{fill:var(--ink);font-size:19px;font-style:italic;text-anchor:middle}
+#penta .big{font-size:22px}
+#penta text.anti{fill:var(--c1)}
+#penta .move{stroke:var(--c2);stroke-width:2}#penta .tip{fill:var(--c2)}
+#penta .move.hot{stroke:var(--c1);stroke-width:3}#penta .tip.hot{fill:var(--c1)}
+.onblue{background:var(--band);color:#fff}
+#quiche .floor{fill:#fff;fill-opacity:.1}
+#quiche .edge{fill:none;stroke:#fff;stroke-width:1.8}
+#quiche .vac{fill:#fff;fill-opacity:.2;stroke:#fff;stroke-width:1.8;stroke-linejoin:round}
+#quiche .two{fill-opacity:.36}
+#quiche .sheet{fill:var(--coral);fill-opacity:.5}
+#quiche .rim{fill:none;stroke:var(--coral);stroke-width:2}
+#quiche .seam{fill:none;stroke:var(--coral);stroke-width:5;stroke-linecap:round}
+#quiche .anyon{fill:none;stroke:#fff;stroke-width:3.4;stroke-linecap:round}
+#quiche .anyon.m{stroke-dasharray:2 7}
+#quiche .end{fill:#fff}#quiche .cross{fill:var(--coral);stroke:#fff;stroke-width:2.4}
+#qkey{margin-top:.9rem;min-height:4.4em}
+#codes button{min-height:44px;padding:0 .8rem;border:1.5px solid var(--edge);border-radius:6px;background:none;font-size:1.1875rem}
+#codes button:hover{background:var(--tint)}
+.lab.aside{grid-template-columns:minmax(0,1.45fr) minmax(0,.8fr)}
+.aside .notes{align-self:center}
+.notes .key+.key{margin-top:.75rem}
+#symmetries{scroll-margin-top:1rem}
+#phases div span{position:absolute;transform:translate(-50%,-50%);background:var(--band);padding:0 .4rem;border-radius:4px;font-size:1.0625rem;line-height:1.45;white-space:nowrap}
+#phases .faint{fill:none;stroke:#fff;stroke-opacity:.28;stroke-width:1.3}
+#phases .bright{fill:none;stroke:var(--coral);stroke-width:2.6}
+.cards .jump{margin-top:.75rem}
+.tags.ink span{color:var(--ink)}
+.bulk{margin-top:2rem}
+.bulk td{vertical-align:middle;padding-block:.5rem}
+.bulk+.note{margin-top:1rem}
+@media(max-width:46rem){.lab.aside{grid-template-columns:minmax(0,1fr)}.bulk td:first-child{font-weight:600}}

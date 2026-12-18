@@ -56,6 +56,7 @@
   authors: with Sakura Schafer-Nameki
   date: March 2026
   arxiv: "2603.28720"
+  interactive: /papers/time-reversal/
   summary: >-
     Time reversal is anti-unitary: it complex conjugates the numbers it acts on. We show
     that symmetries of this kind, including non-invertible ones, are described by a class
