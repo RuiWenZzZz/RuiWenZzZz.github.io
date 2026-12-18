@@ -7,8 +7,9 @@ description: An interactive companion to arXiv:2603.28720. See why time reversal
 ---
 <div class="club solo">
 <div>
-<p class="lead">Time reversal conjugates the complex numbers that pass through it, so its fusion category is defined over $ℝ$. If the trivial line carries only real numbers, $\End(1) = ℝ$, simple objects come in three types. They differ in the numbers that can sit on their line.</p>
-<p class="lead">A quantum system needs complex amplitudes, $\End(1) = ℂ$. Then every simple object is complex, but a number that crosses its line may come out conjugated. Such a line is anti-linear. These categories are called Galois-real, and they include time reversals that have no inverse.</p>
+<p class="lead">Time reversal is anti-unitary: complex numbers that pass through it are conjugated. To include such symmetries in the framework of fusion categories, the categories have to be defined over $ℝ$. There are two cases.</p>
+<p class="lead">If $\End(1) = ℝ$, the category is called <span class="nowrap">$ℝ$-real</span>. These categories describe the defects of phases that preserve time reversal. Their simple objects come in three types, real, complex and quaternionic.</p>
+<p class="lead">If $\End(1) = ℂ$, it is called Galois-real. These describe the defects of phases that break time reversal spontaneously, and also the symmetry operators themselves. Every simple object is complex, and a number that crosses its line may come out conjugated.</p>
 </div>
 <div>
 <div id="types" role="group" aria-label="The three types of simple objects"></div>
@@ -83,17 +84,15 @@ description: An interactive companion to arXiv:2603.28720. See why time reversal
 <h2>One toric code, several symmetries</h2>
 <p>The SymTFT of an anti-linear symmetry is a topological order in 2+1 dimensions on which time reversal acts. It is not gauged there. It acts through a sheet (coral), which ends on the symmetry boundary along the anti-linear line $T$. The boundary therefore breaks time reversal, with one vacuum on each side of the line.</p>
 <p>Time reversal can act on the toric code in several ways. This action and the choice of boundary fix the symmetry. Two boundaries of the same bulk are related by gauging, so their symmetries share a graph of phases.</p>
+<p>If $e$ and $m$ are both Kramers doublets, the bulk is anomalous and describes no symmetry in 1+1 dimensions.</p>
 </div>
 <div><div class="pic onblue"><svg viewBox="0 0 500 330" id="quiche" role="img" aria-label="An anyon line leaves one vacuum of the symmetry boundary, crosses the time-reversal sheet and ends on the other vacuum"></svg><div class="tags" id="qtags"></div></div>
-<p class="note" id="qkey" aria-live="polite"></p></div>
+<div class="dials" id="codes">
+<span id="act"><i>T</i> action</span><div class="jump" role="group" aria-labelledby="act"><button data-act="t">trivial</button><button data-act="e">$e$ Kramers</button><button data-act="m">$m$ Kramers</button><button data-act="x">swaps $e$, $m$</button></div>
+<span id="cond">Condensed</span><div class="jump" role="group" aria-labelledby="cond"><button data-cond="e">$e$</button><button data-cond="m">$m$</button></div>
 </div>
-<table class="read bulk" id="codes"><thead><tr><th>Time reversal in the bulk</th><th>Boundary with $e$ condensed</th><th>Boundary with $m$ condensed</th></tr></thead><tbody>
-<tr><td>Acts trivially</td><td data-l="e condensed"><button data-c="t-e">$ℤ_2×ℤ_2^T$</button></td><td data-l="m condensed"><button data-c="t-m">$ℤ_2×ℤ_2^T$</button></td></tr>
-<tr><td>$e$ is a Kramers doublet</td><td data-l="e condensed"><button data-c="e-e">$ℤ_4^T$</button></td><td data-l="m condensed"><button data-c="e-m">$ℤ_2×ℤ_2^T$, mixed anomaly</button></td></tr>
-<tr><td>$m$ is a Kramers doublet</td><td data-l="e condensed"><button data-c="m-e">$ℤ_2×ℤ_2^T$, mixed anomaly</button></td><td data-l="m condensed"><button data-c="m-m">$ℤ_4^T$</button></td></tr>
-<tr><td>Exchanges $e$ and $m$</td><td colspan="2"><button data-c="x-e">$\TY_{\bar ℂ}(ℤ_2)$</button></td></tr>
-</tbody></table>
-<p class="note">If $e$ and $m$ are both Kramers doublets, the bulk is anomalous and describes no symmetry in 1+1 dimensions.</p>
+<div id="qkey" aria-live="polite"></div></div>
+</div>
 </section>
 </div>
 

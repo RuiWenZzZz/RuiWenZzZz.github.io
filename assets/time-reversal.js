@@ -99,7 +99,7 @@ function pick(k) {
   put('phase', `$${V.name}$ ${u === ALL ? 'completely broken' : whole ? 'unbroken' : `broken to $${u}$`}<small>${label ? { trivial: 'Trivial phase', Haldane: 'Haldane phase', SPT: 'Symmetry-protected phase' }[label] + ', ' + VACUA[n] : VACUA[n].replace(/^./, c => c.toUpperCase())}</small>`);
   const cards = [['Time reversal', symmetry ? 'Broken' : 'Unbroken', what], ['Symmetric defects', name, lines],
     symmetry ? ['Type', 'Galois-real', `$\\End(1) = ℂ$, because time reversal is broken. Numbers are conjugated by the anti-linear lines.`] : ['Type', '$ℝ$-real', `$\\End(1) = ℝ$, because time reversal is unbroken.`],
-    !symmetry ? ['As a symmetry', 'Not possible', `A quantum system needs complex amplitudes. An <span class="nowrap">$ℝ$-real</span> category acts on real ones only.`]
+    !symmetry ? ['As a symmetry', 'None', `The operators of a time-reversal symmetry form a Galois-real category. An <span class="nowrap">$ℝ$-real</span> one describes defects only.`]
     : symmetry === view ? ['As a symmetry', 'The symmetry itself', 'In the completely broken phase, the defects are the symmetry operators.']
     : ['As a symmetry', `$${VIEWS[symmetry].name}$` + (VIEWS[symmetry].extra ? `, ${VIEWS[symmetry].extra}` : ''), `This is what becomes of $${V.name}$ when $${V.gauge}$ is gauged. Phases and walls stay the same, and only the names change.`, symmetry]];
   put('cards', cards.map(([h, big, text, go]) => `<div><h3>${h}</h3><p class="big">${big}</p><p>${text}</p>${go ? `<p class="jump"><button data-view="${go}">Use this symmetry</button></p>` : ''}</div>`).join(''));
@@ -115,16 +115,17 @@ $('phases').onclick = e => { const b = e.target.closest('button'); if (b) pick(+
 $('cards').onclick = e => { const b = e.target.closest('[data-view]'); if (!b) return; open(b.dataset.view, now); $('symmetries').scrollIntoView({ behavior: calm.matches ? 'auto' : 'smooth', block: 'start' }); };
 
 /* ---- the SymTFT: an anyon line leaves the boundary, crosses the sheet of time reversal and ends in the other vacuum ---- */
-const CODES = (() => {
-  const other = { e: 'm', m: 'e' };
-  const plain = a => `$${a}$ is condensed, so the line $${other[a]}$ generates $ℤ_2$ on the boundary. Crossing $T$ twice does nothing to $${a}$, and $T ⊗ T = 1$.`;
-  const four = a => `$${a}$ is condensed. Crossing $T$ twice multiplies it by $−1$, and so does crossing $${other[a]}$. On the boundary $T ⊗ T = ${other[a]}$, so the symmetry is $${Z4T}$.`;
-  const mixed = a => `$${a}$ is condensed, and $T ⊗ T = 1$. The line $${other[a]}$ generates $ℤ_2$. It is a Kramers doublet, and this is the mixed anomaly.`;
-  return { 't-e': plain('e'), 't-m': plain('m'), 'e-e': four('e'), 'e-m': mixed('m'), 'm-e': mixed('e'), 'm-m': four('m'),
-    'x-e': 'The sheet turns $e$ into $m$, so $e$ is condensed in one vacuum and $m$ in the other. The line where the sheet ends has no inverse. Its square is $1 + f$, where $f$ is the fermion $em$.' };
-})();
-function drawCode(code) {
-  const [act, a] = code.split('-'), b = act === 'x' ? 'm' : a, D = [156, -96], H = 168, Y = 296, A = 62, B = 470;
+const swapped = { e: 'm', m: 'e' }, bulk = { act: 'e', cond: 'e' };
+/* The symmetry on the boundary and the reason, for each action of time reversal and each condensed anyon. */
+function explain(act, a) {
+  const b = swapped[a];
+  if (act === 'x') return ['\\TY_{\\bar ℂ}(ℤ_2)', `The sheet turns $${a}$ into $${b}$, so $${a}$ is condensed in one vacuum and $${b}$ in the other. The line where the sheet ends has no inverse. Its square is $1 + f$, where $f$ is the fermion $em$.`];
+  if (act === 't') return [Z22T, `The line $${b}$ generates $ℤ_2$. Crossing $T$ twice does nothing to $${a}$, and $T ⊗ T = 1$.`];
+  if (act === a) return [Z4T, `Crossing $T$ twice multiplies $${a}$ by $−1$, and so does crossing $${b}$. On the boundary this means $T ⊗ T = ${b}$.`];
+  return [Z22T, `The line $${b}$ generates $ℤ_2$, and $T ⊗ T = 1$. But $${b}$ is a Kramers doublet, and this is the mixed anomaly.`, ', mixed anomaly'];
+}
+function drawCode() {
+  const { act, cond: a } = bulk, b = act === 'x' ? swapped[a] : a, D = [156, -96], H = 168, Y = 296, A = 62, B = 470;
   const P = (x, u, v) => [x + D[0] * u, Y - H * v + D[1] * u], s = p => p.map(t => t.toFixed(1)).join(' '), quad = (...p) => `M${p.map(s).join('L')}Z`;
   const face = (p, q) => quad(P(A, p, 0), P(A, q, 0), P(A, q, 1), P(A, p, 1)), edge = (u, v) => `M${s(P(A, u, v))}L${s(P(B, u, v))}`;
   const arc = t => P(A + 205 * Math.sin(Math.PI * t), .2 + .6 * t, .42), path = (p, q) => 'M' + Array.from({ length: 31 }, (_, k) => s(arc(p + (q - p) * k / 30))).join('L');
@@ -138,9 +139,10 @@ function drawCode(code) {
     <g mask="url(#qmask)"><path d="${edge(0, 0)}${edge(0, 1)}" class="edge"/></g>`;
   const tag = (x, y, t, c) => pin(x, y, t, 500, 330, c), [fx, fy] = arc(.22), [bx, by] = arc(.78);
   $('qtags').innerHTML = tag(fx, fy - 15, `$${a}$`) + tag(bx, by - 15, `$${b}$`) + tag(P(A, .5, 1)[0] + 20, P(A, .5, 1)[1] + 22, '$T$') + (act === a ? tag(cx + 46, cy, KRAMERS) : '') + tag(88, 314, 'boundary') + tag(330, 314, 'toric code');
-  document.querySelectorAll('#codes button').forEach(k => k.setAttribute('aria-pressed', k.dataset.c === code)); put('qkey', CODES[code]);
+  document.querySelectorAll('#codes button').forEach(k => k.setAttribute('aria-pressed', k.dataset.act === act || k.dataset.cond === a));
+  const [name, why, extra = ''] = explain(act, a); put('qkey', `<p class="eq">Symmetry: $${name}$${extra}</p><p class="note">${why}</p>`);
 }
-$('codes').onclick = e => { const b = e.target.closest('button'); if (b) drawCode(b.dataset.c); };
-setType(2); drawPentagon(1); drawCode('e-e'); open('z4', 1);
+$('codes').onclick = e => { const b = e.target.closest('button'); if (b) { Object.assign(bulk, b.dataset); drawCode(); } };
+setType(2); drawPentagon(1); drawCode(); open('z4', 1);
 const fit = new ResizeObserver(drawWalls); fit.observe($('phases'));
 }

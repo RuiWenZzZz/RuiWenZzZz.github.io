@@ -283,9 +283,11 @@ math{font-family:"STIX Two Math",math;font-weight:inherit;color:inherit}
 #quiche .anyon{fill:none;stroke:#fff;stroke-width:3.4;stroke-linecap:round}
 #quiche .anyon.m{stroke-dasharray:2 7}
 #quiche .end{fill:#fff}#quiche .cross{fill:var(--coral);stroke:#fff;stroke-width:2.4}
-#qkey{margin-top:.9rem;min-height:4.4em}
-#codes button{min-height:44px;padding:0 .8rem;border:1.5px solid var(--edge);border-radius:6px;background:none;font-size:1.1875rem}
-#codes button:hover{background:var(--tint)}
+.dials{display:grid;grid-template-columns:auto minmax(0,1fr);gap:.5rem .9rem;align-items:center;margin:.9rem 0 1rem}
+.dials .jump{gap:.4rem}
+.dials button{padding:0 .65rem;font-size:1.0625rem}
+#qkey{min-height:7.2rem}
+#qkey .eq{margin:0 0 .35rem}
 .lab.aside{grid-template-columns:minmax(0,1.45fr) minmax(0,.8fr)}
 .aside .notes{align-self:center}
 .notes .key+.key{margin-top:.75rem}
@@ -295,7 +297,4 @@ math{font-family:"STIX Two Math",math;font-weight:inherit;color:inherit}
 #phases .bright{fill:none;stroke:var(--coral);stroke-width:2.6}
 .cards .jump{margin-top:.75rem}
 .tags.ink span{color:var(--ink)}
-.bulk{margin-top:2rem}
-.bulk td{vertical-align:middle;padding-block:.5rem}
-.bulk+.note{margin-top:1rem}
-@media(max-width:46rem){.lab.aside{grid-template-columns:minmax(0,1fr)}.bulk td:first-child{font-weight:600}}
+@media(max-width:46rem){.lab.aside{grid-template-columns:minmax(0,1fr)}
