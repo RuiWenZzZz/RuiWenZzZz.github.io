@@ -1,0 +1,10 @@
+---
+layout: default
+---
+{%- comment -%} Pages in the "interactive" folder. Title, authors and links come from _data/papers.yml. {%- endcomment -%}
+{%- assign p = site.data.papers | where: "id", page.paper | first -%}
+<link rel="stylesheet" href="{{ '/assets/interactive.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+<section class="stage">
+<div class="wrap">
+<p class="byline"><span>{{ p.authors }}</span> <span>{{ p.date }}</span> <a href="https://arxiv.org/abs/{{ p.arxiv }}">arXiv:{{ p.arxiv }}</a></p>
+{{ content }}

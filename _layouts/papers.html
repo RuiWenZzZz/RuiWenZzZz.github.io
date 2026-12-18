@@ -18,7 +18,8 @@ layout: default
 <p class="refs"><span>{{ p.date }}</span>
 {%- if p.source %} <span>{{ p.source }}</span>{% endif %}
 {%- if p.journal %} <a href="https://doi.org/{{ p.doi }}">{{ p.journal }}</a>{% endif %}
-{%- if p.arxiv %} <a href="{{ url }}">arXiv:{{ p.arxiv }}</a>{% endif %}</p>
+{%- if p.arxiv %} <a href="{{ url }}">arXiv:{{ p.arxiv }}</a>{% endif %}
+{%- if p.interactive %} <a href="{{ p.interactive | relative_url }}">Interactive page</a>{% endif %}</p>
 </div>
 </article>
 {% endfor %}

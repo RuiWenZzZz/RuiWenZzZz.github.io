@@ -4,6 +4,7 @@
 #   id       short name for links to the paper, such as /papers/#qca
 #   arxiv    keep the quotes, or zeros at the end of the number get lost
 #   journal, doi, link    optional
+#   interactive  optional: the address of its interactive page (see the "interactive" folder)
 #   picture  optional: upload the file to the "pictures" folder and write its name here
 #   formula  optional: an image in the "formulas" folder, shown under the picture on the main page
 #   caption  the line under the picture
@@ -14,6 +15,7 @@
   authors: with Alison Warman, Francisco Divi, Dominic V. Else and Sakura Schafer-Nameki
   date: December 2026
   arxiv: "2612.02573"
+  interactive: /papers/mixed-and-gapless/
   summary: >-
     Gapless phases and phases of mixed states look like different problems. We propose
     that the same data describe both: a condensable algebra in the symmetry topological
