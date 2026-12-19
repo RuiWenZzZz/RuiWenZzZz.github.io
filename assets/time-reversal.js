@@ -5,19 +5,24 @@ const $ = id => document.getElementById(id), calm = matchMedia('(prefers-reduced
 const Z2T = 'ℤ_2^T', Z4T = 'ℤ_4^T', S3T = 'S_3^T', Z22T = `ℤ_2×${Z2T}`, Z32T = `ℤ_3×${Z2T}`, KRAMERS = '$T^2 = −1$';
 const put = (id, html) => $(id).innerHTML = tex(html);
 
-/* ---- the three types of simple objects ----
-   Each cup creates X and its dual from the trivial line. The cups differ by the number that sits on the line. */
+/* ---- the three types of simple objects, and what becomes of them when the category is complexified ----
+   X is an object of the real category (a square). Its image is a sum of objects of another category, over C (circles).
+   Each entry: name, End(X), complexified End(X), image of X, explanation, drawing. */
+const ROW = 58, simple = (x, bar) => `<circle cx="${x}" cy="${ROW}" r="16" class="${bar ? 'open' : 'solid'}"/><text x="${x}" y="${ROW + 6}" class="${bar ? '' : 'dark'}">Y</text>${bar ? `<path d="M${x - 5} ${ROW - 11}H${x + 7}" class="bar"/>` : ''}`;
+// Time reversal maps an object to itself: an arrow that returns to where it starts.
+const loop = x => `<path d="M${x - 8} ${ROW - 18}C${x - 22} ${ROW - 46} ${x + 22} ${ROW - 46} ${x + 10} ${ROW - 24}" class="turn"/><path d="M${x + 6} ${ROW - 17}l-1 -11l10 5Z" class="head"/>`;
+const plus = x => `<text x="${x}" y="${ROW + 6}" class="num">⊕</text>`, square = sign => `<text x="255" y="${ROW + 6}">T<tspan dy="-7" class="num">2</tspan><tspan dy="7" class="num"> = ${sign}</tspan></text>`;
 const TYPES = [
-  ['Real', 'ℝ', ['1'], `Only real numbers can sit on the line. An example is a state that time reversal preserves.`],
-  ['Complex', 'ℂ', ['1', 'i'], `There are two ways to create the pair, with $1$ or $i$ on the line. An example is a pair of states that time reversal exchanges, such as two opposite $ℤ_3$ charges.`],
-  ['Quaternionic', 'ℍ', ['1', 'i', 'j', 'k'], `There are four ways to create the pair, and the order of numbers on the line matters: $ij = k$, but $ji = −k$. An example is a Kramers doublet, with ${KRAMERS}.`]];
-$('types').innerHTML = TYPES.map(([name, A, units], t) => `<button data-t="${t}"><span>${name}<b>${tex(`$\\End(X) = ${A}$`)}</b></span><svg viewBox="0 0 296 84" aria-hidden="true">${units.map((u, k) => {
-  const x = 37 + 74 * k;
-  return `<text x="${x - 21}" y="17">X</text><text x="${x + 21}" y="17">X</text><path d="M${x + 16} 2H${x + 28}" class="bar"/><path d="M${x - 21} 24V36A21 21 0 0 0 ${x + 21} 36V24" class="cup"/><circle cx="${x}" cy="57" r="13"/><text x="${x}" y="63" class="num${k ? '' : ' up'}">${u}</text>`;
-}).join('')}</svg></button>`).join('');
+  ['Real', 'ℝ', 'ℂ', 'Y', `$X$ stays simple. Time reversal maps $Y$ to itself, with $T^2 = 1$, so it is a singlet. An example is either $ℤ_3$ charge in $\\Rep(${S3T})$.`,
+    simple(130) + loop(130) + square('1')],
+  ['Complex', 'ℂ', 'ℂ ⊕ ℂ', 'Y ⊕ \\bar Y', `$X$ splits into two different simple objects, and time reversal exchanges them. An example is the pair of $ℤ_3$ charges in $\\Rep(${Z32T})$.`,
+    simple(130) + plus(162) + simple(194, true) + `<path d="M137 ${ROW - 24}C148 ${ROW - 41} 176 ${ROW - 41} 187 ${ROW - 24}" class="turn"/><path d="M134 ${ROW - 18}l0 -11l9 6Z" class="head"/><path d="M190 ${ROW - 18}l0 -11l-9 6Z" class="head"/><text x="162" y="${ROW - 42}">T</text>`],
+  ['Quaternionic', 'ℍ', 'M_2(ℂ)', 'Y ⊕ Y', `$X$ becomes two copies of the same simple object. Time reversal maps $Y$ to itself, but with ${KRAMERS}, so $Y$ cannot appear alone. This is a Kramers doublet. An example is $Q$ in $\\Rep(${Z4T})$, where $Y$ is the odd charge of $ℤ_2 = \\{1, T^2\\}$.`,
+    simple(130) + plus(162) + simple(194) + loop(130) + loop(194) + square('−1')]];
+$('types').innerHTML = `<div class="heads" aria-hidden="true"><span></span><svg viewBox="0 0 296 26"><text x="30" y="18">𝒞</text><text x="198" y="18">𝒞<tspan dy="-7" class="num">ℂ</tspan></text></svg></div>` + TYPES.map(([name, A, , , , drawing], t) => `<button data-t="${t}"><span>${name}<b>${tex(`$\\End(X) = ${A}$`)}</b></span><svg viewBox="0 0 296 88" aria-hidden="true"><rect x="102" y="1" width="193" height="86" rx="8" class="other"/><rect x="14" y="${ROW - 16}" width="32" height="32" rx="5" class="solid"/><text x="30" y="${ROW + 6}" class="dark">X</text><path d="M58 ${ROW - 5}v10M58 ${ROW}H84" class="maps"/><path d="M92 ${ROW}l-10 -5v10Z" class="end"/>${drawing}</svg></button>`).join('');
 function setType(t) {
-  document.querySelectorAll('#types button').forEach((b, k) => b.setAttribute('aria-pressed', k === t));
-  const n = TYPES[t][2].length; put('tsum', `$X ⊗ \\bar X = ${n > 1 ? `${n} · ` : ''}1 + ⋯$`); put('tkey', TYPES[t][3]);
+  const [, , big, parts, text] = TYPES[t]; document.querySelectorAll('#types button').forEach((b, k) => b.setAttribute('aria-pressed', k === t));
+  put('tsum', `<span class="gap">$X ↦ ${parts}$</span> $\\End(X) ⊗_ℝ ℂ = ${big}$`); put('tkey', text);
 }
 $('types').onclick = e => { const b = e.target.closest('button'); if (b) setType(+b.dataset.t); };
 

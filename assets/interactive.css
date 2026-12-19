@@ -239,12 +239,23 @@ math{font-family:"STIX Two Math",math;font-weight:inherit;color:inherit}
 #types b{display:block;font-weight:400;white-space:nowrap}
 #types svg{display:block;width:100%;height:auto}
 #types text{fill:#fff;font-size:17px;font-style:italic;text-anchor:middle}
-#types .cup{fill:none;stroke:#fff;stroke-width:2.4;stroke-linecap:round}
-#types .bar{stroke:#fff;stroke-width:1.3}
-#types circle{fill:#fff}
-#types .num{fill:#171a2b;font-size:18px}#types .up{font-style:normal}
-#types [aria-pressed=true] circle{fill:var(--coral)}
+#types .num{font-style:normal}
+#types tspan:first-of-type{font-size:12px}
+#types .dark{fill:#1b2f86}
+#types .solid{fill:#fff}
+#types .open{fill:none;stroke:#fff;stroke-width:1.8}
+#types .bar{stroke:#fff;stroke-width:1.4}
+#types .other{fill:#fff;fill-opacity:.12}
+#types .maps{fill:none;stroke:#fff;stroke-width:2}
+#types .end{fill:#fff}
+#types .turn{fill:none;stroke:var(--coral);stroke-width:2.2}
+#types .head{fill:var(--coral)}
+#types .heads{display:grid;grid-template-columns:8.25rem minmax(0,1fr);gap:.75rem;padding:0 .9rem;margin-bottom:-.35rem}
+#types .heads text{font-size:19px;font-style:normal}
+@media(max-width:46rem){#types button,#types .heads{grid-template-columns:6.7rem minmax(0,1fr);gap:.4rem;padding-inline:.7rem}#types text{font-size:20px}#types tspan:first-of-type{font-size:14px}}
+#tsum .gap{margin-right:.9em}
 #tsum{margin:0 0 .25rem}
+#tkey{min-height:6.2em}
 #linear{margin-bottom:1.25rem}
 #linear button[aria-pressed=true],#codes button[aria-pressed=true]{background:var(--coral);border-color:var(--coral);color:#171a2b}
 #pentagon .hot,#ptags .hot{color:var(--c1)}
