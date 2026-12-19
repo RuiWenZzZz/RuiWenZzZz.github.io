@@ -4,7 +4,7 @@
    and any other \name, which is set upright, such as \End or \Rep. */
 'use strict';
 const tex = (() => {
-  const OPEN = '([⟨{', CLOSE = ')]⟩}|', BIN = '=+−·×⊗⊠/↦';
+  const OPEN = '([⟨{', CLOSE = ')]⟩}|', BIN = '=+−·×⊗⊕⊠/↦';
   const attr = 'stretchy="false" lspace="0" rspace="0"';
   function mathml(src, display) {
     const t = src.replace(/-/g, '−').replace(/(\S)×(?=\S)/g, '$1\\x ').match(/\\[A-Za-z]+|\\.|\d+(?:\.\d+)?|\S/gu) || []; let k = 0;
@@ -40,7 +40,7 @@ const tex = (() => {
           if (t[k] === '′') { k++; s = `<mrow>${s}<mo lspace="0" rspace="0">′</mo></mrow>`; } else if (t[k++] === '_') down = group(true); else up = group(true);
         }
         // Indices on a bracket or on a letter with a tail keep their normal height, as in TeX.
-        if (CLOSE.includes(c) && up || /[gjpqy]/.test(c) && down && !up) { out.push(s); s = '<mrow></mrow>'; }
+        if (CLOSE.includes(c) && (up || down) || /[gjpqy]/.test(c) && down && !up) { out.push(s); s = '<mrow></mrow>'; }
         const big = '∑∏'.includes(c) && display, [u, o, b] = big ? ['munder', 'mover', 'munderover'] : ['msub', 'msup', 'msubsup'];
         out.push(down && up ? `<${b}>${s}${down}${up}</${b}>` : down ? `<${u}>${s}${down}</${u}>` : up ? `<${o}>${s}${up}</${o}>` : s);
       }

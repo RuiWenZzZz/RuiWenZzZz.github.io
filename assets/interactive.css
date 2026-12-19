@@ -203,48 +203,33 @@ math{font-family:"STIX Two Math",math;font-weight:inherit;color:inherit}
 .facts .hot td{background:var(--tint);box-shadow:-.6rem 0 var(--tint)}
 .facts+.note{margin-top:.9rem}
 
-/* QCA: the chain, the fusion table and the flow picture */
-#dual .band,#flow .band{fill:#fff;fill-opacity:.15}
-.strand{fill:none;stroke:#fff;stroke-opacity:.32;stroke-width:1.6}
-.strand.plain{stroke-opacity:.8;stroke-width:2}
-.strand.hot{stroke:var(--coral);stroke-opacity:1;stroke-width:4;stroke-linejoin:round}
-.strand.run{stroke-dasharray:1;animation:run .8s ease-out both}
-.strand.late{animation-delay:.3s}
-@keyframes run{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
-@media(prefers-reduced-motion:reduce){.strand.run{animation:none}}
-#dual .site{fill:#fff}
-#dual .hand{fill:none;stroke:#1b2f86;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
-#dual .on .site{fill:var(--coral)}
-#dual .on .hand{stroke:#171a2b}
-#dual .wave{fill:var(--band);stroke:#fff;stroke-width:1.8}
-#dual .on .wave{stroke:var(--coral);stroke-width:3.2}
-#dual text{fill:#fff;text-anchor:middle;font-size:18px}
-#dual .hit{fill:transparent}
-#dual .spin{cursor:pointer;outline:none}
-#dual .spin:focus-visible .hit{stroke:#fff;stroke-width:2.5}
-#flow .cell{fill:#fff;fill-opacity:.13}
-#flow .dot{fill:#fff}#flow .dot.hot{fill:var(--coral)}
-.fusion{display:grid;gap:2px}
-.fusion b{display:grid;place-items:center;font-weight:400;font-size:1.0625rem;line-height:1.1;white-space:nowrap;min-height:1.7rem}
-.fusion button{aspect-ratio:1;min-width:0;padding:0;border:0;border-radius:3px;background:#ffffff38;color:#171a2b;font-size:1.25rem;line-height:1}
-.fusion button:hover{background:#ffffff5c}
-.fusion .need,.fusion .need:hover{background:var(--coral)}
-.fusion [aria-selected=true]{outline:3px solid #fff;outline-offset:0;position:relative;z-index:1}
-.fusion.many{gap:1px}
-.fusion.many b{font-size:.875rem;min-height:1.4rem}
-.fusion.many button{font-size:.9375rem;border-radius:2px}
-.fusion+.key{margin-top:1rem}
-#sectors{display:block;width:100%;height:auto;margin-bottom:.5rem}
-#sectors .ink{fill:none;stroke:var(--ink);stroke-width:2}
-#sectors .thin{stroke-width:1.5}
-#sectors .go{fill:none;stroke:var(--soft);stroke-width:1.4}
-#sectors .back{fill:none;stroke:var(--c1);stroke-width:3}
-#sectors .tip{stroke:none}#sectors .go.tip{fill:var(--soft)}#sectors .back.tip{fill:var(--c1)}
-#sectors .qubit{fill:var(--c2)}
-#sectors .lab2{fill:var(--ink);font-size:18px;text-anchor:middle}
-#sectors .coral{fill:var(--c1)}
 @media(max-width:46rem){.ask h2{font-size:1.5rem}}
 @media(max-width:23rem){.eq .nowrap{white-space:normal}}
+
+/* QCA: the map of categories and the circuit */
+.tags .left{transform:translate(0,-50%)}
+.opening{max-width:46rem;margin:1.5rem 0 -1rem}
+@media(max-width:46rem){.opening{margin-bottom:.5rem}}
+.opening .lead+.lead{margin-top:1rem}
+.opening .lead{margin-bottom:0}
+#map{height:25rem}
+.zone{position:absolute;border:1.5px solid #ffffff80;border-radius:14px}
+.zone p{margin:.5rem 1rem;font-size:1.0625rem;line-height:1.3}
+.z0{inset:0}
+.z1{inset:30% 4% 4%;background:#ffffff1f}
+.z2{inset:63% 8% 8%;background:#ffffff2b}
+#circuit .wire{fill:none;stroke:var(--ink);stroke-width:2;stroke-linejoin:round}
+#circuit .spine{stroke:var(--ink);stroke-width:5}
+#circuit .line{stroke:var(--c2);stroke-width:3}
+#circuit .wire.hot{stroke:var(--c1);stroke-width:5;stroke-linecap:round}
+#circuit .split{fill:var(--c2)}
+#circuit .merge{fill:var(--page);stroke:var(--c2);stroke-width:2.4}
+#circuit .end{fill:var(--ink)}
+#circuit .end.hot{fill:var(--c1)}
+#circuit .end.half{fill:var(--page);stroke:var(--c1);stroke-width:4}
+#circuit .hit{stroke:transparent;stroke-width:44;cursor:pointer;outline:none}
+#circuit .hit:focus-visible{stroke:var(--c2);stroke-opacity:.14}
+#times button[aria-pressed=true]{background:var(--coral);border-color:var(--coral);color:#171a2b}
 
 /* Time reversal: simple objects, the graph of phases, the pentagon and the SymTFT */
 #types{display:grid;gap:.5rem;margin:1rem 0}

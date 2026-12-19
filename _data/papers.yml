@@ -36,6 +36,7 @@
   authors: with Kansei Inamura and Sakura Schafer-Nameki
   date: May 2026
   arxiv: "2605.15194"
+  interactive: /papers/qca/
   summary: >-
     Many non-invertible symmetries cannot act exactly on a lattice system whose Hilbert
     space is a tensor product of sites. They can if their fusion rules only need to hold
