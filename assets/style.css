@@ -12,15 +12,20 @@ math{font-family:"STIX Two Math",math;font-weight:inherit;color:inherit}
   --page:#12141f; --ink:#e9eaf2; --soft:#a9aec4; --band:#1b2f86; --link:#a3b5ff}}
 
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+html{scroll-behavior:smooth;scroll-padding-top:3.8rem;-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--page);color:var(--ink);font:400 1.125rem/1.6 "STIX Two",Georgia,serif;overflow-wrap:break-word}
 a{color:var(--link);text-underline-offset:.18em;text-decoration-thickness:1px}
 a:hover{text-decoration-thickness:2px}
 a:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
 .wrap{max-width:66rem;margin:auto;padding-inline:clamp(1.25rem,4vw,2.5rem)}
 
+/* Menu: stays at the top of the window while the page scrolls */
+.top{position:sticky;top:-.75rem;z-index:10;background:var(--band);padding-block:1.25rem .5rem;margin-bottom:-.5rem;transition:box-shadow .2s}
+.top.stuck{box-shadow:0 1px 0 #ffffff38,0 3px 14px #0000002e}
+.top a{color:#fff}
+
 /* Header */
-header{background:var(--band);color:#fff;padding-block:1.25rem clamp(2.25rem,5vw,3.5rem)}
+header{display:flow-root;background:var(--band);color:#fff;padding-bottom:clamp(2.25rem,5vw,3.5rem)}
 header a{color:#fff}
 nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:.25rem 1.75rem}
 nav a{text-decoration:none;padding-block:.5rem}
@@ -83,8 +88,9 @@ address{font-style:normal}
   .rows>*,.rows>h3,.rows>.photo+.about{grid-column:1}
   .rows>h3{margin-bottom:.35rem}
   .rows>.photo{max-width:14rem;margin-bottom:1.5rem}
-  nav{justify-content:flex-start;column-gap:1.5rem}
+  nav{justify-content:flex-start;column-gap:clamp(.9rem,5vw,1.5rem)}
+  .top:has(.name){top:-4.05rem}   /* the name scrolls away and the links stay */
   nav .name{flex-basis:100%}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-@media print{header,footer{background:none;color:#000}header a,footer a{color:#000}nav,.slides{display:none}.hero{display:block}article{break-inside:avoid}}
+@media print{header,footer{background:none;color:#000}header a,footer a{color:#000}.top,.slides{display:none}.hero{display:block}article{break-inside:avoid}}
