@@ -27,5 +27,3 @@ Open quantum systems are described by mixed states, which have topological phase
 ### Gapless phases
 
 Topological phases are usually protected by an energy gap. I study what survives without one, in particular gapless symmetry-protected topological phases. Andrew Potter and I constructed [lattice models](papers/#bulk-boundary) of these phases from group cohomology and [classified them](papers/#classification) in 1+1 dimensions. I later extended the classification to 2+1 dimensions using [string condensation](papers/#string-condensation).
-
-{% include notes.html %}

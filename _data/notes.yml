@@ -1,0 +1,34 @@
+# The Notes page is built from this list, newest first.
+#
+# To add a note, upload the PDF to the "notes" folder, copy an entry, paste it at the top
+# and change the text. A PDF that is not listed here still appears at the bottom of the page.
+#   id       short name for links to the note, such as /notes/#l-theory
+#   file     name of the PDF in the "notes" folder
+#   pages    optional
+#   picture  optional: upload the file to the "pictures" folder and write its name here
+#   caption  the line under the picture
+#   alt      what the picture shows, for readers who cannot see it
+# Formulas in the summary and caption are TeX between dollar signs, such as $L_3$.
+
+- id: l-theory
+  title: "L-Theory and Clifford Quantum Cellular Automata"
+  date: December 2026
+  file: l-theory-and-clifford-qca.pdf
+  pages: 46
+  summary: >-
+    Clifford quantum cellular automata (QCAs) send Pauli operators to Pauli operators, so
+    classifying them is a problem about symplectic forms with a notion of locality. Algebraic
+    <span class="nowrap">L-theory</span> solves it. The first part of these notes introduces
+    <span class="nowrap">L-theory</span> from scratch, from Witt groups and formations to its
+    spectrum and its controlled version, which keeps track of locality. The second part
+    reviews the classification of Clifford QCAs by Haah and Yang. Cutting a QCA along a
+    hyperplane lowers its dimension by one. This makes the answer periodic in the dimension,
+    and a single spectrum contains the groups in all dimensions.
+  picture: l-theory.svg
+  caption: >-
+    Each cut lowers the dimension $d$ by one. For qudits of odd prime dimension $p$, nontrivial
+    Clifford QCAs (coral) appear in every fourth dimension.
+  alt: >-
+    A helix descends from d = 7 to d = 0, one dot per dimension, above a circle marked
+    L0, L1, L2 and L3. The dots at d = 3 and d = 7 are large, coral and labelled W(F_p), and
+    both lie directly above L0. Below, the formula Cl_d(Z_p) is isomorphic to L_(3-d)(F_p).

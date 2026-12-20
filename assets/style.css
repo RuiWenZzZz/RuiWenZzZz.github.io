@@ -1,6 +1,10 @@
 @font-face{font-family:"STIX Two";src:url(stix-two.woff2) format("woff2");font-weight:400 700;font-display:swap}
 @font-face{font-family:"STIX Two";src:url(stix-two-italic.woff2) format("woff2");font-weight:400 700;font-style:italic;font-display:swap}
 
+/* Formulas set by math.js */
+@font-face{font-family:"STIX Two Math";src:url(stix-two-math-tex.woff2) format("woff2");font-display:swap}
+math{font-family:"STIX Two Math",math;font-weight:inherit;color:inherit}
+
 /* Colours: change them here and the whole site follows. */
 :root{color-scheme:light dark;
   --page:#fff; --ink:#171a2b; --soft:#565b73; --band:#1d3fc4; --link:#1d3fc4; --coral:#ff7a66}

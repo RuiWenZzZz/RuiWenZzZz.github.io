@@ -1,0 +1,33 @@
+---
+layout: default
+---
+{%- comment -%} Entries come from _data/notes.yml. PDFs in the notes folder without an entry are listed by file name at the end. {%- endcomment -%}
+{%- assign pdfs = site.static_files | where: "extname", ".pdf" | where_exp: "f", "f.path contains '/notes/'" | sort: "basename" -%}
+{%- assign listed = site.data.notes | map: "file" -%}
+<main class="wrap papers">
+{% for n in site.data.notes %}
+{%- assign url = n.file | prepend: '/notes/' | relative_url %}
+<article id="{{ n.id }}">
+{%- if n.picture %}
+<figure>
+<img src="{{ n.picture | prepend: '/pictures/' | relative_url }}" alt="{{ n.alt | escape }}" width="480" height="360"{% if forloop.index > 2 %} loading="lazy"{% endif %}>
+<figcaption>{{ n.caption }}</figcaption>
+</figure>
+{%- endif %}
+<div>
+<h2><a href="{{ url }}">{{ n.title }}</a></h2>
+{{ n.summary | markdownify }}
+<p class="refs"><span>{{ n.date }}</span> <a href="{{ url }}">PDF{% if n.pages %}, {{ n.pages }} pages{% endif %}</a></p>
+</div>
+</article>
+{% endfor %}
+{%- for f in pdfs %}{% unless listed contains f.name %}
+<article>
+<div>
+<h2><a href="{{ f.path | relative_url }}">{{ f.basename | replace: "_", " " | escape }}</a></h2>
+<p class="refs"><a href="{{ f.path | relative_url }}">PDF</a></p>
+</div>
+</article>
+{%- endunless %}{% endfor %}
+</main>
+<script src="{{ '/assets/math.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
