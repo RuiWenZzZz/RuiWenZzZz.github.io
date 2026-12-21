@@ -1,0 +1,50 @@
+# The "Suggest a topic" form at the bottom of the Notes page.
+#
+# Suggestions are sent to the email in _config.yml by FormSubmit (formsubmit.co). The very
+# first suggestion triggers an email from FormSubmit asking you to confirm; nothing is
+# delivered until you click its link. FormSubmit then also offers a random string to use
+# instead of your address: paste it after form_id to keep the address out of the page source.
+form_id: ""
+
+# Readers must choose one of these areas. A suggestion is accepted only if its topic or
+# details contain at least one of the words below (any area's words count, upper or lower
+# case). Words of four letters or fewer must appear as whole words; longer ones also match
+# as the start of a word, so "symmetr" matches "symmetry" and "symmetries".
+areas:
+  - name: Generalized and higher-categorical symmetries
+    words: [symmetr, higher-form, non-invertible, noninvertible, categor, fusion, monoidal,
+      modular, braided, morita, bimodule, drinfeld, tube algebra, hopf, groupoid, 2-group,
+      higher group, gauging, orbifold, duality, dualities, kramers, time-reversal, time reversal,
+      symtft, sandwich, tqft, topological field theor, defect, anomal, charge, generalized]
+  - name: Lattice models, anomalies and tensor networks
+    words: [lattice, spin chain, spin model, anomal, lieb-schultz, lsm, tensor network, mps,
+      peps, mpo, matrix product, hamiltonian, commuting projector, string-net, string net,
+      levin-wen, toric code, kitaev, ising, potts, clock model, xxz, heisenberg, quantum double,
+      on-site, onsite, locality, local operator, ground state]
+  - name: Topological order, defects and braiding
+    words: [topological order, topological phase, anyon, braid, three-loop, loop excitation,
+      condensa, condensable, gapped boundar, gapped interface, domain wall, excitation, fracton,
+      chern-simons, dijkgraaf-witten, twisted gauge, gauge theor, modular tensor, invertible,
+      spt, symmetry-protected, symmetry-enriched, majorana, fermion, spin structure,
+      bosoniz, fermioniz, e_n, e_k, homotopy type]
+  - name: Mixed-state phases
+    words: [mixed state, mixed-state, density matri, decoheren, open quantum, open system,
+      quantum channel, channel, lindblad, strong symmetr, weak symmetr, average symmetr, noise,
+      noisy, measurement, purification, markov, renyi, rényi, fidelity, steady state,
+      intrinsically mixed, dissipat]
+  - name: Gapless phases and criticality
+    words: [gapless, critical, conformal, cft, gspt, igspt, luttinger, renormali, rg,
+      phase transition, deconfine, emergent, central charge, boundary condition, quantum critical]
+  - name: Quantum cellular automata and locality
+    words: [cellular automat, qca, clifford, locality-preserving, l-theory, witt, gnvw, index,
+      translation, shift, quantum circuit, circuit, finite-depth, unitar, pauli, floquet,
+      entangle, quasi-local, operator algebra, c*-algebra]
+  - name: Quantum error correction
+    words: [error correct, error-correct, qec, quantum code, stabilizer, css, ldpc, qldpc,
+      surface code, color code, colour code, decoder, decoding, threshold, logical,
+      fault-toleran, fault toleran, subsystem code, holographic code, qudit, qubit]
+  - name: Mathematical background
+    words: [k-theory, algebraic topology, homotop, cohomolog, homolog, cobordism, spectra,
+      spectrum, spectral sequence, von neumann, subfactor, category theory, infinity-categor,
+      ∞-categor, operad, sheaf, sheaves, derived, stable homotopy, chain complex, functor,
+      topos, representation theor]
