@@ -5,4 +5,23 @@ layout: default
 <main class="wrap rows">
 {% if photo %}<img class="photo" src="{{ photo.path | relative_url }}" alt="{{ site.title }}">{% endif %}
 {{ content }}
+{%- comment -%} Entries come from _data/software.yml. {%- endcomment -%}
+{%- if site.data.software and site.data.software != empty %}
+<h2 id="software">Software</h2>
+{% for s in site.data.software %}
+<article id="{{ s.id }}">
+{%- if s.picture %}
+<figure>
+<img src="{{ s.picture | prepend: '/pictures/' | relative_url }}" alt="{{ s.alt | escape }}" width="480" height="360" loading="lazy">
+<figcaption>{{ s.caption }}</figcaption>
+</figure>
+{%- endif %}
+<div>
+<h3><a href="{{ s.link }}">{{ s.title }}</a></h3>
+{{ s.summary | markdownify }}
+<p class="refs"><span>{{ s.date }}</span>{% for l in s.links %} <a href="{{ l.url }}">{{ l.text }}</a>{% endfor %}</p>
+</div>
+</article>
+{% endfor %}
+{%- endif %}
 </main>

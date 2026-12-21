@@ -62,19 +62,21 @@ h3{font-size:1.125rem;line-height:1.6;font-weight:600}
 .rows ul{list-style:none;padding:0}
 .rows li{color:var(--soft);margin-bottom:.75rem}
 .rows li a{font-size:1.1875rem;margin-right:.5rem}
+.rows>article{grid-column:1/-1;max-width:none;margin:0}
+.rows>article+article{margin-top:clamp(3.25rem,6vw,4.5rem)}
 
-/* Papers page */
+/* Papers page, and Software on the main page */
 article{display:grid;grid-template-columns:minmax(0,.83fr) minmax(0,1fr);gap:1.25rem clamp(2rem,4vw,3rem);align-items:start;scroll-margin-top:2rem}
 article+article{margin-top:clamp(3.25rem,6vw,4.5rem)}
 article>div:only-child{grid-column:1/-1;max-width:42rem}
 figure{margin:0}
 figure img{display:block;width:100%;height:auto}
 figcaption{margin-top:.75rem;color:var(--soft);font-size:1rem;line-height:1.45;text-wrap:pretty}
-article h2{font-size:1.5rem;line-height:1.25;margin:-.2rem 0 .5rem;text-wrap:pretty}
+article h2,article h3{font-size:1.5rem;line-height:1.25;letter-spacing:-.01em;margin:-.2rem 0 .5rem;text-wrap:pretty}
 .nowrap{white-space:nowrap}
 sub{line-height:0}
 article p{margin:0 0 1rem;text-wrap:pretty}
-article h2+p:not(.authors){margin-top:.875rem}
+article h2+p:not(.authors),article h3+p{margin-top:.875rem}
 .authors{color:var(--soft);line-height:1.45}
 article .refs{display:flex;flex-wrap:wrap;gap:.25rem 1.25rem;margin:0;color:var(--soft);font-size:1.0625rem}
 

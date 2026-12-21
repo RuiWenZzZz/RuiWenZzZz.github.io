@@ -1,0 +1,35 @@
+# The Software section at the end of the main page is built from this list, newest first.
+#
+# To add something, copy an entry, paste it at the top and change the text.
+#   id        short name for links to it, such as /#margin
+#   link      where the title leads
+#   links     the links at the end, each with its text and address
+#   picture   optional: upload the file to the "pictures" folder and write its name here
+#   caption   the line under the picture
+#   alt       what the picture shows, for readers who cannot see it
+# If the list is empty, the section disappears.
+
+- id: margin
+  title: "Margin"
+  date: December 2026
+  link: https://github.com/RuiWenZzZz/Margin
+  summary: >-
+    A small Mac app I made for reading papers. It floats beside a PDF or web page, and you
+    can ask it about an equation, a lemma or the whole paper. Claude answers with typeset
+    formulas, and it reads only the pages your question needs. Chats are deleted unless you
+    save them.
+
+
+    Margin is free and open source. It needs [Claude Code](https://claude.com/claude-code)
+    and a Claude plan that includes it.
+  links:
+    - text: Download for Mac
+      url: https://github.com/RuiWenZzZz/Margin/releases/latest
+    - text: Guide and source code
+      url: https://github.com/RuiWenZzZz/Margin
+  picture: margin.svg
+  caption: Select a formula (coral) and ask about it beside the page.
+  alt: >-
+    A page of a paper with the formula D sigma squared equals T times 1 plus D f in a dashed
+    coral frame. A coral line leads from it to a small floating panel, where the question
+    "What is T?" is answered with "Translation by one site."
