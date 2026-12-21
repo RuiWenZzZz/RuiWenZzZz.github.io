@@ -83,29 +83,6 @@ footer a{color:#fff}
 footer h2{margin:0 0 1rem}
 address{font-style:normal}
 
-/* "Suggest a topic" form on the Notes page */
-.suggest{max-width:42rem;margin-top:clamp(3.5rem,7vw,5rem);padding-top:clamp(2rem,4vw,2.75rem);border-top:1px solid color-mix(in srgb,var(--soft) 40%,transparent)}
-.suggest h2{margin:0 0 .75rem}
-.suggest>p{margin:0 0 1.5rem;text-wrap:pretty}
-.suggest form{display:grid;gap:.35rem}
-.suggest label{font-weight:600;margin-top:.9rem}
-.suggest label span{font-weight:400;color:var(--soft);font-size:1rem;margin-left:.35rem}
-.suggest input,.suggest select,.suggest textarea{font:inherit;font-size:1.0625rem;color:var(--ink);background:var(--page);width:100%;padding:.55rem .7rem;border:1px solid color-mix(in srgb,var(--soft) 70%,transparent);border-radius:4px}
-.suggest textarea{resize:vertical;line-height:1.5}
-.suggest ::placeholder{color:var(--soft);opacity:.75}
-.suggest :is(input,select,textarea,button):focus-visible{outline:3px solid var(--coral);outline-offset:1px}
-.suggest .pair{display:grid;grid-template-columns:1fr 1fr;gap:0 1.25rem}
-.suggest .pair>div{display:grid;gap:.35rem;align-content:start}
-.suggest .honey{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
-.suggest button{justify-self:start;margin-top:.5rem;font:inherit;font-weight:600;color:#fff;background:var(--band);border:0;border-radius:4px;padding:.6rem 1.4rem;cursor:pointer}
-.suggest button:hover{filter:brightness(1.12)}
-.suggest button:disabled{opacity:.6;cursor:wait}
-.suggest .status{margin:.75rem 0 0;min-height:1.6em;font-size:1.0625rem}
-.suggest .status.error{color:var(--coral)}
-@media(prefers-color-scheme:light){.suggest .status.error{color:#c2321c}}
-.suggest .status.ok{color:var(--link)}
-@media(max-width:46rem){.suggest .pair{grid-template-columns:minmax(0,1fr)}}
-
 @media(max-width:46rem){
   .hero,.rows,article{grid-template-columns:minmax(0,1fr)}
   .rows>*,.rows>h3,.rows>.photo+.about{grid-column:1}
