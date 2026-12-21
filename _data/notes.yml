@@ -5,6 +5,8 @@
 #   id       short name for links to the note, such as /notes/#l-theory
 #   file     name of the PDF in the "notes" folder
 #   pages    optional
+#   plain    optional: a second version of the same note, such as a plain layout, also in the
+#            "notes" folder; plain_pages is its number of pages
 #   picture  optional: upload the file to the "pictures" folder and write its name here
 #   caption  the line under the picture
 #   alt      what the picture shows, for readers who cannot see it
@@ -15,17 +17,23 @@
   date: December 2026
   file: l-theory-and-clifford-qca.pdf
   pages: 147
+  plain: l-theory-and-clifford-qca-plain.pdf
+  plain_pages: 125
   summary: >-
-    Clifford quantum cellular automata (QCAs) send Pauli operators to Pauli operators, so
-    classifying them is a problem about symplectic forms with a notion of locality. Algebraic
-    <span class="nowrap">L-theory</span> solves it. Part I is a self-contained introduction to
-    <span class="nowrap">L-theory</span> with proofs, from forms, Witt groups and formations to
-    the <span class="nowrap">L-theory</span> spectrum and the controlled categories that keep
-    track of locality. Part II explains, again with proofs, how these tools give the
-    classification of Clifford QCAs by Haah and Yang. Cutting a QCA along a hyperplane lowers
-    its dimension by one, which makes the answer periodic in the dimension; a worked example
-    shows a nontrivial Clifford QCA in three dimensions. The groups in all dimensions fit into
-    a single spectrum, a shift of the <span class="nowrap">L-theory</span> spectrum.
+    These are expository notes: the results are established, and the notes explain them with
+    proofs. The classification of Clifford quantum cellular automata (QCAs) is due to Haah for
+    translation-invariant QCAs and to Yang on general lattices. It rests on algebraic
+    <span class="nowrap">L-theory</span>, created by Wall, Novikov and Ranicki, and on the
+    controlled algebra of Pedersen and Weibel. Clifford QCAs send Pauli operators to Pauli
+    operators, so classifying them is a problem about symplectic forms with a notion of
+    locality. Part I is a self-contained introduction to <span class="nowrap">L-theory</span>,
+    from forms, Witt groups and formations to the <span class="nowrap">L-theory</span> spectrum
+    and the controlled categories that keep track of locality. Part II explains how these
+    tools give the classification. Cutting a QCA along a hyperplane (Haah's boundary algebra)
+    lowers its dimension by one, which makes the answer periodic in the dimension; a
+    worked example shows a nontrivial Clifford QCA in three dimensions. The groups in all
+    dimensions fit into a single spectrum, a shift of the <span class="nowrap">L-theory</span>
+    spectrum, as Kitaev proposed for QCAs in general.
   picture: l-theory.svg
   caption: >-
     Each cut lowers the dimension $d$ by one. For qudits of odd prime dimension $p$, nontrivial
