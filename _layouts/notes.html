@@ -19,7 +19,7 @@ layout: default
 <div>
 <h2><a href="{{ url }}">{{ n.title }}</a></h2>
 {{ n.summary | markdownify }}
-<p class="refs"><span>{{ n.date }}</span> <a href="{{ url }}">PDF{% if n.pages %}, {{ n.pages }} pages{% endif %}</a>
+<p class="refs"><span>{{ n.date }}</span> <a href="{{ url }}">{% if n.plain %}Stylish version{% else %}PDF{% endif %}{% if n.pages %}, {{ n.pages }} pages{% endif %}</a>
 {%- if n.plain %} <a href="{{ n.plain | prepend: '/notes/' | relative_url }}">Plain version{% if n.plain_pages %}, {{ n.plain_pages }} pages{% endif %}</a>{% endif %}</p>
 </div>
 </article>
