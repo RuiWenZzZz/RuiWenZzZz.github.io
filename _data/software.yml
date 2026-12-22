@@ -21,8 +21,8 @@
 
 
     Margin is free and open source, and runs on a subscription you already have: a Claude
-    plan with [Claude Code](https://claude.com/claude-code) or, from version 0.3, a ChatGPT
-    plan with [Codex](https://developers.openai.com/codex).
+    plan with [Claude Code](https://claude.com/claude-code), or a ChatGPT plan with
+    [Codex](https://developers.openai.com/codex).
   links:
     - text: Download for Mac
       url: https://github.com/RuiWenZzZz/Margin/releases/latest
