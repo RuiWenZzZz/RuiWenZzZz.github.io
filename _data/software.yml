@@ -15,13 +15,14 @@
   link: https://github.com/RuiWenZzZz/Margin
   summary: >-
     A small Mac app I made for reading papers. It floats beside a PDF or web page, and you
-    can ask it about an equation, a lemma or the whole paper. Claude answers with typeset
-    formulas, and it reads only the pages your question needs. Chats are deleted unless you
-    save them.
+    can ask it about an equation, a lemma or the whole paper. Claude or ChatGPT answers with
+    typeset formulas, and it reads only the pages your question needs. Chats are deleted
+    unless you save them.
 
 
-    Margin is free and open source. It needs [Claude Code](https://claude.com/claude-code)
-    and a Claude plan that includes it.
+    Margin is free and open source, and runs on a subscription you already have: a Claude
+    plan with [Claude Code](https://claude.com/claude-code) or, from version 0.3, a ChatGPT
+    plan with [Codex](https://developers.openai.com/codex).
   links:
     - text: Download for Mac
       url: https://github.com/RuiWenZzZz/Margin/releases/latest
