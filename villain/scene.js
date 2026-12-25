@@ -63,9 +63,9 @@ vec3 letters(vec2 p){            // the name cut out of black iron, with the lig
   float t=I; vec2 q=D.xy+(p-D.xy)/D.z; float on=smoothstep(.35,1.6,t), go=smoothstep(.4,3.,t);
   vec2 L=vec2(mix(-.05,.62,go),.5+.16*sin(t*.9)-.05); float asp=R.x/R.y;
   float blur=texture2D(word,q,5.).r, edge=texture2D(word,q,2.5).r, w=texture2D(word,q).r;
-  vec2 d=(L-q)/48.*.96, s=q+d*ign(gl_FragCoord.xy); float acc=0., k=1.;
-  for(int i=0;i<48;i++){ float fire=.35+1.3*pow(fbm(s*vec2(asp,1.)*4.+vec2(-T*.35,T*.22)),2.)*2.; acc+=texture2D(word,s,1.).r*k*fire*exp(-3.4*length((s-L)*vec2(asp*.62,1.))); k*=.971; s+=d; }
-  acc/=48.; float behind=exp(-1.9*length((q-L)*vec2(asp*.62,1.))), tex=fbm(q*vec2(asp,1.)*26.);
+  vec2 d=(L-q)/36.*.96, s=q+d*ign(gl_FragCoord.xy); float acc=0., k=1.;
+  for(int i=0;i<36;i++){ vec2 e=s*vec2(asp,1.)*4.+vec2(-T*.35,T*.22); float fire=n2(e)*.62+n2(e*2.3+3.1)*.33; fire=.35+2.6*fire*fire; acc+=texture2D(word,s,1.).r*k*fire*exp(-3.4*length((s-L)*vec2(asp*.62,1.))); k*=.962; s+=d; }
+  acc/=36.; float behind=exp(-1.9*length((q-L)*vec2(asp*.62,1.))), tex=fbm(q*vec2(asp,1.)*26.);
   vec3 lit=mix(GREEN*vec3(1.4,1.,.9),GOLD*1.3,smoothstep(.55,1.,behind)); 
   vec3 col=vec3(.010,.013,.012)*(.4+tex)*on; col+=lit*(edge*(1.-w))*.5*on*behind*(.6+tex);
   col+=w*lit*on*(.05+5.*behind*behind*behind)*(.7+.6*fbm(q*vec2(asp,1.)*7.+T*.4)); float ry=acc*acc*7.+acc*.5; col+=ry*on*mix(GREEN*vec3(1.2,1.,.9),GOLD*1.2,smoothstep(.5,.95,behind)*.8)*1.5; col+=blur*lit*.03*on;
