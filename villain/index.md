@@ -9,7 +9,7 @@ oxford: https://www.maths.ox.ac.uk/people/rui.wen
 
 # The main page of the villain edition. The main site has its own text, in index.md at the top level.
 
-position: Doctor of gapless phases. By day, postdoctoral research associate, Mathematical Institute, University of Oxford
+position: Doctor of condensed matter, sovereign of its symmetries. By day, postdoctoral research associate, Mathematical Institute, University of Oxford
 
 intro: >-
     Wen does not ask a symmetry whether it is invertible. Wen studies them all: their
