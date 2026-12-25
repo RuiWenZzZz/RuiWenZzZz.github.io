@@ -7,6 +7,7 @@
 #   interactive  optional: the address of its interactive page (see the "interactive" folder)
 #   picture  optional: upload the file to the "pictures" folder and write its name here
 #   decree   optional: the gold line above the title in the villain edition
+#   decree_summary  optional: the summary in the villain edition; without it the usual summary is shown
 #   formula  optional: an image in the "formulas" folder, shown under the picture on the main page
 #   caption  the line under the picture
 #   alt      what the picture shows, for readers who cannot see it
@@ -25,6 +26,14 @@
     correspondence between them, in any dimension and for non-invertible symmetries too. It matches the known
     classifications in 1+1 and 2+1 dimensions, and extends the latter to
     symmetry-enriched mixed topological orders.
+  decree_summary: >-
+    Gapless phases and phases of mixed states presented themselves as different
+    problems. Wen and allies were not deceived. They propose that the same data describe
+    both: a condensable algebra in the symmetry topological field theory (SymTFT) of the
+    microscopic symmetry. The proposed correspondence is one-to-one, in any dimension,
+    and non-invertible symmetries are granted no exemption. The known classifications in
+    1+1 and 2+1 dimensions were inspected, and found to agree with Wen. The latter now
+    extends to symmetry-enriched mixed topological orders.
   picture: mixed-and-gapless.svg
   formula: mixed-and-gapless.svg
   caption: One algebra (coral), with a gapless boundary above and a maximally mixed one below.
@@ -47,6 +56,14 @@
     every weakly integral fusion category in this way. We also show, under physical
     assumptions on defects, that the category determines the indices of the QCAs, up to
     redefining the symmetry operators.
+  decree_summary: >-
+    Many non-invertible symmetries cannot act exactly on a lattice system whose Hilbert
+    space is a tensor product of sites. They considered the matter closed. Wen and
+    allies reopened it: the fusion rules need only hold up to quantum cellular automata
+    (QCAs), such as a lattice translation. Every weakly integral fusion category has now
+    been realized in this way. Under physical assumptions on defects, the category even
+    determines the indices of the QCAs, up to redefining the symmetry operators. The
+    automata were not given a choice.
   picture: qca.svg
   formula: qca.svg
   caption: Applied twice, the Ising duality operator shifts the whole chain by one site.
@@ -68,6 +85,14 @@
     of fusion categories over the real numbers that we call Galois-real. Their module
     categories classify gapped phases in 1+1 dimensions, and the symmetries themselves
     appear as boundary conditions of a SymTFT enriched by time reversal.
+  decree_summary: >-
+    Time reversal is anti-unitary: it complex conjugates the numbers it acts on. Others
+    politely look away. Wen and Schafer-Nameki did not, and showed that symmetries of
+    this kind, the non-invertible ones included, are described by a class of fusion
+    categories over the real numbers. They named them Galois-real, and the name shall
+    stand. Their module categories classify gapped phases in 1+1 dimensions, and the
+    symmetries themselves appear as boundary conditions of a SymTFT enriched by time
+    reversal.
   picture: time-reversal.svg
   formula: time-reversal.svg
   caption: A number that crosses a time-reversal line comes out complex conjugated.
@@ -88,6 +113,14 @@
     skeleton of a gapless phase. One example is an intrinsically gapless
     symmetry-protected topological phase (SPT) whose symmetry is non-invertible and
     becomes an anomalous <span class="nowrap">2-group</span> at low energy.
+  decree_summary: >-
+    In 2+1 dimensions, symmetry defects can be surfaces, lines and points. Together they
+    form a fusion 2-category, and together they serve Wen. Commanding the SymTFT in 3+1
+    dimensions, Wen constructs gapped phases with such symmetries, and shows that the
+    SymTFT captures the complete topological skeleton of a gapless phase. Among the
+    trophies is an intrinsically gapless symmetry-protected topological phase (SPT)
+    whose symmetry is non-invertible and becomes an anomalous <span
+    class="nowrap">2-group</span> at low energy.
   picture: fusion-2-categories.svg
   formula: fusion-2-categories.svg
   caption: Surface, line and point defects in the bulk, stretched between the symmetry and the phase.
@@ -107,6 +140,13 @@
     condensation of strings. I show that a class of string condensations in
     3+1-dimensional topological orders is exactly dual to 2+1-dimensional gapless SPTs.
     This classifies symmetric phases without topological order, both gapped and gapless.
+  decree_summary: >-
+    Anyon condensation in 2+1 dimensions underlies the holographic description of
+    1+1-dimensional phases. A lesser mind would have rested there. One dimension up, Wen
+    orders the strings to condense, and they condense. A class of string condensations
+    in 3+1-dimensional topological orders is exactly dual to 2+1-dimensional gapless
+    SPTs. Symmetric phases without topological order, gapped and gapless alike, are
+    thereby classified. They may thank Wen at their leisure.
   picture: string-condensation.svg
   formula: string-condensation.svg
   caption: Flux strings, each bound to an SPT string, condense and can end on the boundary.
@@ -126,6 +166,14 @@
     the reference boundary allows fermionic anyons to condense there. This reproduces the
     classification, edge modes and stacking rules of fermionic SPTs, and leads to a new
     intrinsically gapless SPT with an emergent fermionic anomaly.
+  decree_summary: >-
+    Topological holography describes the symmetry of a system by a topological order in
+    one dimension higher. The fermions believed themselves exempt. Wen, Ye and Potter
+    placed a local fermion on the reference boundary, which allows fermionic anyons to
+    condense there, and the fermions of 1+1 dimensions fell into line. The
+    classification, edge modes and stacking rules of fermionic SPTs are all reproduced,
+    and a new intrinsically gapless SPT with an emergent fermionic anomaly has been
+    dragged into the light.
   picture: fermions.svg
   formula: fermions.svg
   caption: A fermion line runs from a local fermion to the Majorana mode between a trivial and a Kitaev phase.
@@ -148,6 +196,13 @@
     keep the symmetry unbroken. What remains after the condensation is a twisted gauge theory, and its twist
     is the anomaly that emerges at low energy. The phase is intrinsically gapless exactly
     when this anomaly is nontrivial.
+  decree_summary: >-
+    The gapless SPTs of bosons in 1+1 dimensions have been classified. Each answers to
+    exactly one partial anyon condensation in a 2+1-dimensional gauge theory that keeps
+    the symmetry unbroken. What survives the condensation is a twisted gauge theory, and
+    its twist is the anomaly that emerges at low energy. When this anomaly is
+    nontrivial, and only then, the phase is intrinsically gapless. Wen and Potter hear
+    no appeals.
   picture: classification.svg
   formula: classification.svg
   caption: >-
@@ -172,6 +227,13 @@
     energy although the microscopic one is not. We construct lattice models for them from
     group cohomology, and connect the edge states directly to the emergent anomaly by
     gauging the part of the symmetry that acts only on gapped degrees of freedom.
+  decree_summary: >-
+    Intrinsically gapless SPTs harbour edge states that no gapped phase with the same
+    symmetry and dimension could have. Their secret is a symmetry that is anomalous at
+    low energy, although the microscopic one swears it is not. Wen and Potter construct
+    lattice models for them from group cohomology, then gauge the part of the symmetry
+    that acts only on gapped degrees of freedom. The edge states and the emergent
+    anomaly are thus exposed as accomplices.
   picture: bulk-boundary.svg
   formula: bulk-boundary.svg
   caption: A gapless chain with Z<sub>4</sub> symmetry. The square of the symmetry acts only on the two end spins.
@@ -190,6 +252,12 @@
     low-energy operators, and a global part, its topological defects, and a symmetry acts
     through a functor into the latter. Later chapters construct and classify gapless SPTs,
     and use topological holography to study phases with generalized symmetries.
+  decree_summary: >-
+    The work that made Wen a Doctor. A phase has a local part, its low-energy operators,
+    and a global part, its topological defects, and a symmetry acts through a functor
+    into the latter. So it is written, for Wen wrote it. Later chapters construct and
+    classify gapless SPTs, and turn topological holography upon phases with generalized
+    symmetries. The committee was wise, and agreed.
   picture: thesis.svg
   formula: thesis.svg
   caption: A functor sends each symmetry defect to a topological defect of the phase.

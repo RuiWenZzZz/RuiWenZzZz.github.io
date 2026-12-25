@@ -15,7 +15,7 @@
 <div>
 {% if n.decree %}<p class="proclaim">{{ n.decree }}</p>{% endif %}
 <h3><a href="{{ url }}">{{ n.title }}</a></h3>
-{{ n.summary | markdownify }}
+{{ n.decree_summary | default: n.summary | markdownify }}
 <p class="refs"><span>{{ n.date }}</span> <a href="{{ url }}">{% if n.plain %}Stylish version{% else %}PDF{% endif %}{% if n.pages %}, {{ n.pages }} pages{% endif %}</a>
 {%- if n.plain %} <a href="{{ n.plain | prepend: '/notes/' | relative_url }}">Plain version{% if n.plain_pages %}, {{ n.plain_pages }} pages{% endif %}</a>{% endif %}</p>
 </div>

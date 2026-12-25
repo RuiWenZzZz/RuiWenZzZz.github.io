@@ -21,7 +21,7 @@ To edit a file, open it and click the pencil icon, then commit.
 The fortress at `/villain/` is a second edition of this site. The small fortress on the main page leads to it, and "Speak plainly" leads back.
 
 - Papers, notes and interactive pages come from the same files as the main site, so a change there reaches both.
-- The `decree:` line of a paper or note is the gold sentence above its title, shown only there.
+- The `decree:` line of a paper or note is the gold sentence above its title, and `decree_summary:` replaces its summary. Both are shown only there, and both are optional.
 - A new picture turns green and gold by itself. A hand-coloured copy can go in `villain/pictures`, under the same name.
 - Its own text is in `villain/index.md`, and its colours are in `villain/style.css`. The drawings are in `_includes/villain`.
 - To take the link off the main page, delete the line with `teaser.html` in `_layouts/default.html`.

@@ -12,7 +12,7 @@
 {% if p.decree %}<p class="proclaim">{{ p.decree }}</p>{% endif %}
 <h3><a href="{{ url }}">{{ p.title }}</a></h3>
 {% if p.authors %}<p class="authors">{{ p.authors }}</p>{% endif %}
-{{ p.summary | markdownify }}
+{{ p.decree_summary | default: p.summary | markdownify }}
 <p class="refs"><span>{{ p.date }}</span>
 {%- if p.source %} <span>{{ p.source }}</span>{% endif %}
 {%- if p.journal %} <a href="https://doi.org/{{ p.doi }}">{{ p.journal }}</a>{% endif %}

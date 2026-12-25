@@ -9,6 +9,7 @@
 #            "notes" folder; plain_pages is its number of pages
 #   picture  optional: upload the file to the "pictures" folder and write its name here
 #   decree   optional: the gold line above the title in the villain edition
+#   decree_summary  optional: the summary in the villain edition; without it the usual summary is shown
 #   caption  the line under the picture
 #   alt      what the picture shows, for readers who cannot see it
 # Formulas in the summary and caption are TeX between dollar signs, such as $L_3$.
@@ -30,6 +31,17 @@
     algebra of Pedersen and Weibel. Part I introduces these tools with proofs. Part II explains
     how they give the classification, why it is periodic in the dimension, and how the groups
     in all dimensions form a shift of the <span class="nowrap">L-theory</span> spectrum.
+  decree_summary: >-
+    These notes expound established results, for even Wen honours those who came before.
+    Clifford quantum cellular automata (QCAs) send Pauli operators to Pauli operators,
+    so classifying them is a problem about symplectic forms with a notion of locality.
+    The classification, due to Haah for translation-invariant QCAs and to Yang on
+    general lattices, is given by algebraic <span class="nowrap">L-theory</span> (Wall,
+    Novikov, Ranicki) together with the controlled algebra of Pedersen and Weibel. Part
+    I introduces these tools, with proofs. Part II explains how they give the
+    classification, why it is periodic in the dimension, and how the groups in all
+    dimensions form a shift of the <span class="nowrap">L-theory</span> spectrum. Skip a
+    page, and Wen will know.
   picture: l-theory.svg
   caption: >-
     Each cut lowers the dimension $d$ by one. For qudits of odd prime dimension $p$, nontrivial
