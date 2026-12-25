@@ -1,4 +1,4 @@
 {%- comment -%} A picture in the colours of the villain edition: include.name is its file name. {%- endcomment -%}
 {%- assign mine = include.name | prepend: '/villain/pictures/' -%}
 {%- assign found = site.static_files | where: "path", mine | first -%}
-<img src="{% if found %}{{ mine | relative_url }}{% else %}{{ include.name | prepend: '/pictures/' | relative_url }}{% endif %}"{% unless found %} class="tint"{% endunless %} alt="{{ include.alt | replace: 'coral', 'gold' | escape }}" width="480" height="360"{% if include.lazy %} loading="lazy"{% endif %}>
+<img src="{% if found %}{{ mine | relative_url }}{% else %}{{ include.name | prepend: '/pictures/' | relative_url }}{% endif %}"{% unless found %} class="tint"{% endunless %} alt="{{ include.alt | replace: 'coral', 'gold' | replace: 'white', 'green' | escape }}" width="480" height="360"{% if include.lazy %} loading="lazy"{% endif %}>
