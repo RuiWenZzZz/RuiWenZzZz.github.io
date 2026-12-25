@@ -49,8 +49,8 @@ function drawCircuit() {
   $('circuit').innerHTML = `<clipPath id="rim"><path d="M14 0H440V400H14Z"/></clipPath><g clip-path="url(#rim)"><path d="${s}" class="wire"/><path d="${above}" class="wire line"/><path d="M14 ${TOP}H440" class="spine"/><path d="${hot}" class="wire hot"/>${knots}</g>${targets}`;
   $('circuittags').innerHTML = tags + pin(450, TOP, W, H, 'chain', 'left') + pin(X(0) + 32, 135, W, H, '$1 ⊕ f$') + pin(X(1) - 54, (A[0][0] + A[0][1]) / 2 - 8, W, H, '$σ$') + pin(X(1) + 13, (A[0][0] + A[0][1]) / 2 + 8, W, H, '$σ$');
   press('times', b => +b.dataset.n === times);
-  put('circuitkey', times === 1 ? 'Click a leg to follow it. One duality: the line $𝒟_σ$ is fused into the chain from above, and this changes the sector. The circuit $U_σ$ below changes it back. It splits every leg into two $σ$ lines and passes one of them to the left. Half of the coral site has moved.'
-    : 'Click a leg to follow it. Two dualities: above the chain, the two $σ$ lines fuse to $1 + f$, exactly as in the category. Below it, the coral site has been passed on as a whole, one half at a time: $U_σ^2 = T$.');
+  put('circuitkey', times === 1 ? 'Click a leg to follow it. One duality: the line $𝒟_σ$ is fused into the chain from above, and this changes the sector. The circuit $U_σ$ below changes it back. It splits every leg into two $σ$ lines and passes one of them to the left. Half of the ' + (document.documentElement.dataset.accent || 'coral') + ' site has moved.'
+    : 'Click a leg to follow it. Two dualities: above the chain, the two $σ$ lines fuse to $1 + f$, exactly as in the category. Below it, the ' + (document.documentElement.dataset.accent || 'coral') + ' site has been passed on as a whole, one half at a time: $U_σ^2 = T$.');
 }
 $('times').onclick = e => { const b = e.target.closest('button'); if (b) { times = +b.dataset.n; drawCircuit(); } };
 $('circuit').onclick = e => { const k = e.target.dataset.k; if (k) { leg = +k; drawCircuit(); } };

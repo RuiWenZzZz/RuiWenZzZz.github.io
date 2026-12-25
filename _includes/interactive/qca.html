@@ -1,0 +1,86 @@
+<div class="opening">
+<p class="lead">A fusion category $𝒞$ says how symmetry operators multiply. On a chain whose Hilbert space is a tensor product of sites, its rules can hold exactly only if every quantum dimension is an integer. The Ising duality has dimension $\sqrt 2$, so $σ × σ = 1 + f$ cannot hold there.</p>
+<p class="lead">It can hold up to a quantum cellular automaton (QCA), a unitary that keeps local operators local. For Ising the QCA is a translation: applied twice, the duality moves the whole chain by one site. Every weakly integral category, with all $d_x^2$ integers, can be realized in this way.</p>
+</div>
+</div>
+</section>
+
+<main class="panels">
+<section class="stage ask">
+<div class="wrap">
+<h2>Which symmetries fit on a tensor product?</h2>
+<div class="lab aside">
+<div class="graph" id="map" role="group" aria-label="Fusion categories, sorted by their quantum dimensions">
+<div class="zone z0"><p>Fusion categories</p></div><div class="zone z1"><p>Weakly integral: every $d^2$ is an integer</p></div><div class="zone z2"><p>Integral: every $d$ is an integer</p></div>
+</div>
+<div class="notes">
+<p class="key"><b>Integral</b> categories can be realized exactly.</p>
+<p class="key"><b>Weakly integral</b> categories can be realized up to QCAs. Where square roots appear, the QCAs cannot be removed.</p>
+<p class="key"><b>All others</b> cannot be realized on a tensor product, not even up to QCAs. This rests on the paper’s assumptions about symmetry defects.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="picked">
+<div class="wrap">
+<p class="which">The category selected above</p>
+<h2 id="category" aria-live="polite"></h2>
+<div class="cards" id="cards"></div>
+</div>
+</section>
+
+<div class="wrap inter">
+<section class="chain">
+<div>
+<h2>Why a QCA is unavoidable</h2>
+<p>Cut $D_{x}$ open, so that it acts on part of the chain. Each end is a defect. The left one multiplies the dimension of the Hilbert space by $\ldim(D_x)$, the right one by $\rdim(D_x)$. On a tensor product both are ratios of integers, and</p>
+<p class="eq"><span class="gap">$$\ldim · \rdim = d_x^2,$$</span> $$\frac{\ldim}{\rdim} = \ind(D_x)^2.$$</p>
+<p>So $d_x^2$ is rational, which for a fusion category means an integer: $𝒞$ is weakly integral. Fibonacci, with $d_τ^2 = 2.618…$, is ruled out, and no QCA can help.</p>
+<p>If $d_{x}$ is an integer times $\sqrt{n_x}$, with $n_{x}$ square-free, then $\ind(D_x)$ is a rational number times $\sqrt{n_x}$. The index of a QCA is rational, so attaching one never removes the root. Instead, a QCA has to balance the roots in the fusion rules. In the simplest choice of operators,</p>
+<p class="eq"><span class="gap">$$D_x D_y = U ∑_z D_z,$$</span> $$\ind(U) = \sqrt{\frac{n_x n_y}{n_z}}.$$</p>
+<p>The QCA is the same for every channel $z$.</p>
+</div>
+<div>
+<h3>The Ising duality, $d_σ = \sqrt 2$</h3>
+<table class="facts"><thead><tr><th>$\ind(D_σ)$</th><th>ldim</th><th>rdim</th><th></th></tr></thead><tbody>
+<tr><td>1</td><td>$\sqrt 2$</td><td>$\sqrt 2$</td><td>impossible</td></tr>
+<tr class="hot"><td>$1/\sqrt 2$</td><td>1</td><td>2</td><td>the usual duality $D_σ$</td></tr>
+<tr><td>$\sqrt 2$</td><td>2</td><td>1</td><td>$D_σ T^{−1}$</td></tr>
+</tbody></table>
+<p class="note">With index $1/\sqrt 2$, one defect adds nothing and the other adds a whole qubit. With index 1, each would have to add half a qubit.</p>
+</div>
+</section>
+
+<section class="chain">
+<div>
+<h2>A model for every weakly integral category</h2>
+<p>Take the anyon chain of $𝒞$. The lines of $𝒞$ fall into grades, one for each root $\sqrt n$ that occurs, and so does the Hilbert space. With a suitable choice of legs, every sector $ℋ_g$ is a tensor product.</p>
+<p>A symmetry line $𝒟_x$ acts from above. It fuses exactly as in $𝒞$, but it leads from $ℋ_0$ to another sector $ℋ_g$. A circuit $U_g$ acts from below and leads back. The operator on $ℋ_0$ is $D_x = U_g 𝒟_x$.</p>
+<p>The circuits are where the QCAs come from. Each one splits a piece off every leg and passes it to the neighbour. For Ising, the legs are $1 ⊕ f$ and the piece is a $σ$ line, which is half a qubit. Two circuits pass on the whole leg.</p>
+</div>
+<div>
+<div class="pic"><svg viewBox="0 0 520 400" id="circuit" role="group" aria-label="An anyon chain with symmetry lines above it and circuits below it. Select a leg to follow it."></svg><div class="tags ink" id="circuittags"></div></div>
+<div class="dials"><span id="count">Operator</span><div class="jump" id="times" role="group" aria-labelledby="count"><button data-n="1">$D_σ$</button><button data-n="2">$D_σ D_σ$</button></div></div>
+<p class="note" id="circuitkey" aria-live="polite"></p>
+</div>
+</section>
+
+<section class="slim">
+<h2>Tambara–Yamagami symmetries</h2>
+<p>For $\TY(A)$ the model is explicit. Every site carries an element of the abelian group $A$. The invertible operators $D_{a}$ multiply all of them by $a$. The duality uses a bicharacter $χ$ of $A$:</p>
+<p class="eq">$$D_m|x⟩ =$$ <span class="gap">$$|A|^{−L/2} ∑_y ∏_i χ(x_i^{−1}x_{i+1}, y_i) |y⟩,$$</span> $$D_m D_m = T ∑_a D_a.$$</p>
+<p>For $A = ℤ_2$ this is the Ising duality. When $|A|$ is a perfect square, $d_m = \sqrt{|A|}$ is an integer, and a different choice of operators removes the translation. An example is $A = ℤ_2×ℤ_2$.</p>
+</section>
+</div>
+
+<section class="wrap slim last">
+<h2>In the paper</h2>
+<p>That every weakly integral fusion category can be realized up to QCAs is a theorem, proved with the model above. The indices of the QCAs are computed in the model and agree with the general formula.</p>
+<p>The formula itself, and the argument that $𝒞$ must be weakly integral, rest on physical assumptions about symmetry defects. Without them, weak integrality is still a conjecture.</p>
+<p><a href="https://arxiv.org/abs/2605.15194">Read the paper on arXiv</a></p>
+</section>
+</main>
+<noscript><p class="wrap">The diagrams on this page need JavaScript.</p></noscript>
+<script src="{{ '/assets/math.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
+<script src="{{ '/assets/qca.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>

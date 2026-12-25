@@ -1,0 +1,22 @@
+{%- comment -%} One paper, from an entry p of _data/papers.yml. {%- endcomment -%}
+{%- assign p = include.p -%}
+{%- if p.arxiv %}{% assign url = "https://arxiv.org/abs/" | append: p.arxiv %}{% else %}{% assign url = p.link %}{% endif %}
+<article id="{{ p.id }}">
+{%- if p.picture %}
+<figure>
+<div class="frame">{% include villain/picture.html name=p.picture alt=p.alt lazy=true %}</div>
+<figcaption>{{ p.caption | replace: "coral", "gold" }}</figcaption>
+</figure>
+{%- endif %}
+<div>
+{% if p.decree %}<p class="proclaim">{{ p.decree }}</p>{% endif %}
+<h3><a href="{{ url }}">{{ p.title }}</a></h3>
+{% if p.authors %}<p class="authors">{{ p.authors }}</p>{% endif %}
+{{ p.summary | markdownify }}
+<p class="refs"><span>{{ p.date }}</span>
+{%- if p.source %} <span>{{ p.source }}</span>{% endif %}
+{%- if p.journal %} <a href="https://doi.org/{{ p.doi }}">{{ p.journal }}</a>{% endif %}
+{%- if p.arxiv %} <a href="{{ url }}">arXiv:{{ p.arxiv }}</a>{% endif %}
+{%- if p.interactive %}{% assign here = p.interactive | prepend: '/villain' %}{% assign themed = site.pages | where: "permalink", here | first %} <a href="{% if themed %}{{ here | relative_url }}{% else %}{{ p.interactive | relative_url }}{% endif %}">Interactive page</a>{% endif %}</p>
+</div>
+</article>

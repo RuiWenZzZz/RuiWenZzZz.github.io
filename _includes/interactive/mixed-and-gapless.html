@@ -1,0 +1,147 @@
+<div class="club">
+<div>
+<p class="lead">A symmetry 𝒞 is encoded in a topological order 𝒵(𝒞) in one dimension higher, its SymTFT. Condensing an algebra 𝒜 in part of the bulk fixes which modes are gapped, and the reduced order <span class="nowrap">𝒵(𝒞)/𝒜</span> carries the gapless ones on its physical boundary.</p>
+<p class="lead">Heat only that boundary, and the modes fixed by 𝒜 stay in their ground state. The same 𝒜 then describes a phase of mixed states. The picture is the same in every dimension.</p>
+</div>
+<div class="sandwich">
+<div class="pic"><svg viewBox="0 0 480 330" id="box" role="img" aria-label="Club sandwich: the symmetry boundary C, the bulk Z(C), the condensation interface A, the reduced bulk Z(C)/A and the physical boundary"></svg><div id="tags"></div></div>
+<div class="heat"><label for="T1">Boundary temperature</label><output></output><input type="range" id="T1" min="0" max="1" step="0.01" value="0"><span><i>T</i> = 0</span><span><i>T</i> = ∞</span></div>
+</div>
+</div>
+<div class="tabs" role="tablist" aria-label="Dimension"><button role="tab" id="tab-1d" aria-controls="panel-1d" data-tab="1d">1+1D phases</button><button role="tab" id="tab-2d" aria-controls="panel-2d" data-tab="2d">2+1D phases</button></div>
+</div>
+</section>
+
+<main class="panels">
+<div id="panel-1d" role="tabpanel" aria-labelledby="tab-1d">
+<section class="stage">
+<div class="wrap">
+<div class="lab">
+<div class="choose">
+<div class="groups" role="group" aria-label="Symmetry group"></div>
+<div class="hasse" role="group" aria-label="Condensable algebras"></div>
+</div>
+<div class="side">
+<p class="key" id="which"></p>
+<p class="key">White ones are gapped phases. Dashed coral ones are intrinsic.</p>
+<p class="key">Read as gapless phases, they move down a line by condensing more. Read as mixed phases, they move up a line by a strongly symmetric local channel.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="picked">
+<div class="wrap">
+<p class="which">The phase selected above</p>
+<h2 id="alg" aria-live="polite"></h2>
+<table class="read"><thead><tr><th>Symmetry</th><th>As a gapless phase</th><th>As a mixed phase</th></tr></thead><tbody id="rows"></tbody></table>
+<div class="pair three">
+<div><h3>Reduced order</h3><p class="eq" id="red"></p><p class="note" id="rednote"></p></div>
+<div><h3>Fixed-point state</h3><p class="eq" id="rho"></p><p class="note" id="rnote"></p></div>
+<div><h3>Correlators</h3><p class="eq"><i>C</i> = Tr(<i>ρ</i>𝒫)&emsp;<i>R</i><sub>1</sub> = Tr(√<i>ρ</i> 𝒫 √<i>ρ</i> 𝒫<sup>†</sup>)</p><p class="note">𝒫 moves an anyon between two distant points of the chain.</p></div>
+</div>
+</div>
+</section>
+
+<div class="wrap inter">
+
+<section class="chain">
+<div>
+<h2>Heating the ℤ<sub>4</sub> chain</h2>
+<p>The <a href="{{ '/papers/#bulk-boundary' | relative_url }}">lattice model of the ℤ<sub>4</sub> intrinsically gapless SPT</a> can be solved exactly at any temperature. Its strong terms lock <i>τ</i><sup>x</sup> on each link to the domain walls of <i>σ</i><sup>z</sup>. Let <i>P</i> project onto the locked states. What is left is a gapless chain <i>H</i> of free fermions, and only this chain is heated:</p>
+<p class="eq"><i>ρ</i><sub>T</sub> ∝ <i>P</i> e<sup>−<i>H</i>/<i>T</i></sup> <i>P</i></p>
+<p>At <i>T</i> = 0 the charge <i>e</i><sup>2</sup> has power-law correlations, the sign of a gapless phase. At any <i>T</i> &gt; 0 they decay exponentially, while <i>R</i><sub>1</sub> levels off at a nonzero value. That is strong-to-weak symmetry breaking. The string order of 𝒜 equals 1 throughout.</p>
+</div>
+<div>
+<div class="heat"><label for="T2">Chain temperature</label><output></output><input type="range" id="T2" min="0" max="1" step="0.01" value="0.2"><span>0</span><span>∞</span></div>
+<div class="plot"><svg id="plot" role="img" aria-label="Correlators against distance at the chosen temperature"></svg><div id="tip" hidden></div></div>
+<p class="note">Infinite chain, even <i>r</i>, both axes logarithmic, temperature in units of the coupling <i>J</i>. The thin line is <i>C</i> at <i>T</i> = 0, which falls as <i>r</i><sup>−1/2</sup>.</p>
+<details><summary>Values</summary><table class="vals"><thead><tr><th><i>r</i></th><th>String order</th><th><i>R</i><sub>1</sub></th><th>|<i>C</i>|</th></tr></thead><tbody id="vals"></tbody></table></details>
+</div>
+</section>
+
+<section class="chain">
+<div>
+<h2>A non-invertible symmetry: Rep(<i>D</i><sub>4</sub>)</h2>
+<p>Let <i>D</i><sub>4</sub> = (ℤ<sub>2</sub><sup><i>a</i></sup> × ℤ<sub>2</sub><sup><i>b</i></sup>) ⋊ ℤ<sub>2</sub><sup><i>c</i></sup> with <i>cac</i> = <i>b</i>, and put a group element on every site. For each representation Γ, the operator <i>S</i><sub>Γ</sub> multiplies a configuration by the character of its holonomy <i>g</i><sub>1</sub><i>g</i><sub>2</sub>⋯<i>g</i><sub><i>L</i></sub>.</p>
+<p>The two-dimensional representation <i>E</i> gives a symmetry with no inverse: <i>S</i><sub><i>E</i></sub><sup>2</sup> = 1 + <i>S</i><sub>1<sub><i>a</i></sub></sub> + <i>S</i><sub>1<sub><i>c</i></sub></sub> + <i>S</i><sub>1<sub><i>ca</i></sub></sub>.</p>
+<p>A symmetry is strong when its operator has a single value on the whole state, and weak when the value varies.</p>
+<div id="dtext"></div>
+</div>
+<div>
+<div class="seg" id="dpick" role="group" aria-label="Rep(D4) state"></div>
+<div id="dchain"></div>
+<p class="jump"><button id="dnew">Draw another configuration</button></p>
+<table class="spread"><thead><tr><th>Operator</th><th>Here</th><th>Values across the whole state</th></tr></thead><tbody id="dvals"></tbody></table>
+</div>
+</section>
+
+<section class="slim">
+<h2>Intrinsic phases</h2>
+<p>Only one Lagrangian algebra contains 1 ⊕ <i>e</i><sup>2</sup><i>m</i><sup>2</sup>, and it breaks ℤ<sub>4</sub> to ℤ<sub>2</sub>. Read as a gapless phase, it cannot be gapped unless the symmetry breaks. Read as a mixed phase, no strongly symmetric local channel can produce it from a symmetric gapped pure state, because such a channel needs a Lagrangian algebra that contains 𝒜.</p>
+<p class="jump"><button data-go="4:2,2">ℤ<sub>4</sub></button><button data-go="9:3,3">ℤ<sub>9</sub>, one of two</button><button data-go="8:2,4">ℤ<sub>8</sub>, partly broken</button><button data-go="D4:8">Rep(<i>D</i><sub>4</sub>)</button><button data-go="D4:20">Rep(<i>D</i><sub>4</sub>), partly broken</button></p>
+</section>
+</div>
+</div>
+
+<div id="panel-2d" role="tabpanel" aria-labelledby="tab-2d" hidden>
+<section class="stage">
+<div class="wrap">
+<p class="say">With no symmetry imposed, 𝒜 is a premodular category ℬ: the anyon lines that survive decoherence, with their fusion and braiding.</p>
+<div class="picks"><div><h3>Mixed topological orders</h3><div class="groups" id="orders" role="group" aria-label="Mixed topological orders"></div></div><div><h3>Mixed SETs with ℤ<sub>2</sub> symmetry</h3><div class="groups" id="sets" role="group" aria-label="Mixed symmetry-enriched orders"></div></div></div>
+<div class="lab">
+<div>
+<div id="braid" role="img" aria-label="Braiding of the surviving lines"></div>
+<p class="key" id="cell" aria-live="polite"></p>
+</div>
+<div class="graph" role="group" aria-label="Channel graph"></div>
+<p class="key" id="gkey"></p>
+</div>
+</div>
+</section>
+
+<section class="picked">
+<div class="wrap">
+<p class="which">The phase selected above</p>
+<h2 id="order" aria-live="polite"></h2>
+<div class="cards" id="cards"></div>
+</div>
+</section>
+
+<div class="wrap inter">
+
+<section class="pair wide">
+<div>
+<h2>Reading the channel graph</h2>
+<p>An arrow from <i>ρ</i><sub>2</sub> to <i>ρ</i><sub>1</sub> is a local channel. It exists exactly when there is a braided functor ℬ<sub>1</sub> → ℬ<sub>2</sub>. Dropping lines is always possible, since the remaining ones are still included in the old order. New braiding can never be created.</p>
+<p>The functor may also send transparent bosons to 1, and this gives the coral arrows that run both ways. Rep(ℤ<sub>2</sub>) maps to Vec by <i>e</i> → 1. On the lattice, random star operators turn <span class="nowrap">|0⋯0⟩</span> into the <i>e</i>-decohered toric code, and resetting every qubit undoes it. A transparent fermion cannot be sent to 1, so nothing leads from Vec back to sVec, and sVec is intrinsically mixed.</p>
+</div>
+<div>
+<h2>Two-way connected orders</h2>
+<p>If a braided functor maps ℬ onto a smaller part of itself and leaves that part fixed, ℬ can be reduced to it. Repeating this gives the core of ℬ. Two orders are connected in both directions exactly when their cores agree.</p>
+<p>Two toric codes have ten decohered phases and four two-way arrows, which leaves six classes. Their cores are Vec, sVec, TC, the three-fermion order 3F, <span class="nowrap">TC ⊠ sVec</span> and <span class="nowrap">TC ⊠ TC</span>.</p>
+<p class="jump"><button data-show="two">Show two toric codes</button><button data-show="ising">Show double Ising</button></p>
+</div>
+</section>
+
+<section class="slim">
+<h2>What symmetry adds</h2>
+<p>With a ℤ<sub>2</sub> symmetry the data are a pair (𝒟, <i>q</i>), where <i>q</i> is the symmetry charge. If some line braids with <i>q</i>, that line is a symmetry flux and ℤ<sub>2</sub> stays strong. If <i>q</i> is transparent, ℤ<sub>2</sub> is broken from strong to weak.</p>
+<p>Symmetry can make an ordinary order intrinsic. Rep(ℤ<sub>2</sub>) alone can be prepared from a product state. Once <i>e</i> carries half a charge, no symmetric local channel can prepare it from a ℤ<sub>2</sub> SPT.</p>
+<p class="jump"><button data-show="half:4">Show this phase</button></p>
+</section>
+</div>
+</div>
+
+<section class="wrap slim last">
+<h2>In the paper</h2>
+<p>This page shows small examples. The paper treats any fusion category symmetry in 1+1 dimensions, all mixed topological orders in 2+1 dimensions, and their enrichment by any finite group, including symmetries that permute anyons.</p>
+<p>The correspondence between gapless and mixed phases is a proposal, checked against the known classifications. That a map of algebras 𝒜<sub>1</sub> → 𝒜<sub>2</sub> gives a local channel from <i>ρ</i><sub>2</sub> to <i>ρ</i><sub>1</sub> is a theorem. The converse is shown for 2+1D topological orders and is in general a conjecture.</p>
+<p><a href="https://arxiv.org/abs/2612.02573">Read the paper on arXiv</a></p>
+</section>
+</main>
+<noscript><p class="wrap">The diagrams on this page need JavaScript.</p></noscript>
+<script src="{{ '/assets/condensation.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
+<script src="{{ '/assets/channels.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
+<script src="{{ '/assets/mixed-and-gapless.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
+<script src="{{ '/assets/mixed-2d.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>

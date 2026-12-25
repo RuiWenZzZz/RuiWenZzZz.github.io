@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+{%- comment -%} Frame of the villain edition. Search engines are sent to the main site: page.classic is the address of the same page there. {%- endcomment -%}
+{%- assign home = false %}{% if page.permalink == "/villain/" %}{% assign home = true %}{% endif -%}
+{%- assign base = '' %}{% unless home %}{% assign base = '/villain/' | relative_url %}{% endunless -%}
+{%- assign classic = page.classic | default: '/' -%}
+{%- if page.paper %}{% assign classic = page.permalink | remove_first: '/villain' %}{% endif -%}
+<html lang="en" data-accent="gold">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title }} – {{ site.title }}</title>
+<meta name="description" content="{{ page.description | default: site.description }}">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="{{ classic | absolute_url }}">
+<meta name="theme-color" content="#0c1a14">
+<meta property="og:title" content="{{ page.title }} – {{ site.title }}">
+<meta property="og:description" content="{{ page.description | default: site.description }}">
+<meta property="og:image" content="{{ '/villain/card.png' | absolute_url }}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="{{ '/villain/icon.svg' | relative_url }}" type="image/svg+xml">
+{% if page.paper %}<link rel="stylesheet" href="{{ '/assets/interactive.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+{% endif %}<link rel="stylesheet" href="{{ '/villain/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+{% if page.paper %}<link rel="stylesheet" href="{{ '/villain/interactive.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+{% endif %}</head>
+<body>
+<div class="menu">
+<nav class="wrap" aria-label="Main">
+{% unless home %}<a class="name" href="{{ base }}">{{ site.title }}</a>{% endunless %}
+<a href="{{ base }}#research">Research</a>
+<a href="{{ base }}#papers">Papers</a>
+<a href="{{ base }}#notes">Notes</a>
+<a href="#contact">Contact</a>
+<a class="voice" href="{{ classic | relative_url }}">Speak plainly</a>
+</nav>
+</div>
+<header>
+{% if home %}{% include villain/sky.svg %}{% include villain/hero.html %}{% else %}{% include villain/clouds.svg %}<div class="wrap inner"><h1>{{ page.title }}</h1></div>{% endif %}
+</header>
+{{ content }}
+<footer id="contact" class="band">
+<div class="wrap court">
+<div><h2>Contact</h2><p>Petitions are heard by email. Kneeling is optional.</p></div>
+{% include contact.html %}
+</div>
+</footer>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="villain-tint" color-interpolation-filters="sRGB"><feColorMatrix values="0.983 -0.012 -0.029 0 -0.024 0.332 0.659 -0.181 0 0.146 -0.468 1.708 -0.426 0 0.111 0 0 0 1 0"/></filter></svg>
+</body>
+</html>

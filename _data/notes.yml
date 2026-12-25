@@ -8,12 +8,14 @@
 #   plain    optional: a second version of the same note, such as a plain layout, also in the
 #            "notes" folder; plain_pages is its number of pages
 #   picture  optional: upload the file to the "pictures" folder and write its name here
+#   decree   optional: the gold line above the title in the villain edition
 #   caption  the line under the picture
 #   alt      what the picture shows, for readers who cannot see it
 # Formulas in the summary and caption are TeX between dollar signs, such as $L_3$.
 
 - id: l-theory
   title: "L-Theory and Clifford Quantum Cellular Automata"
+  decree: "Wen teaches. Attendance is not optional."
   date: December 2026
   file: l-theory-and-clifford-qca.pdf
   pages: 147

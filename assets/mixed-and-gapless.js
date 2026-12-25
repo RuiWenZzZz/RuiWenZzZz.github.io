@@ -117,7 +117,7 @@ let warm = 0;
 function drawBox() {
   $('box').innerHTML = `<g stroke-linejoin="round">${slab(X0, X1, .08)}${slab(X1, X2, .03)}
     <path d="${face(X0)}" fill="#fff" fill-opacity=".9" stroke="#fff" stroke-width="1.8"/>
-    <path d="${face(X1)}" fill="#ff7a66" fill-opacity=".94" stroke="#ff7a66" stroke-width="1.8"/>
+    <path d="${face(X1)}" fill="var(--coral)" fill-opacity=".94" stroke="var(--coral)" stroke-width="1.8"/>
     <path d="${face(X2)}" fill="#fff" fill-opacity=".1" stroke="#fff" stroke-width="1.8"/><g id="cells">${cells.map((_, n) => { const i = n % NU, j = n / NU | 0; return `<path d="${quad(at(X2, i / NU, j / NV), at(X2, (i + 1) / NU, j / NV), at(X2, (i + 1) / NU, (j + 1) / NV), at(X2, i / NU, (j + 1) / NV))}" fill="#fff"/>`; }).join('')}</g><g id="waves" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round">${'<path/>'.repeat(6)}</g></g>`;
   const tag = (x, y, t, c = '') => `<span class="t ${c}" style="left:${x / 4.8}%;top:${y / 3.3}%">${t}</span>`, mid = x => x + D[0] / 2, my = Y - H0 / 2 + D[1] / 2;
   $('tags').innerHTML = tag(mid(X0), my, '𝒞', 'dark') + tag(mid(X1), my, '𝒜', 'dark') + tag((X0 + D[0] + X1) / 2 - 18, Y + 20, '𝒵(𝒞)') + tag((X1 + D[0] + X2) / 2 - 26, Y + 20, '𝒵(𝒞)/𝒜');
@@ -172,7 +172,7 @@ function pick(P) {
   const line = new Set([P, ...P.above, ...P.below].map(Q => Q.id));
   document.querySelectorAll('.hasse line').forEach(l => {
     const [a, b] = l.dataset.e.split('|'), on = line.has(a) && line.has(b) && !(P.above.some(Q => Q.id === a) && P.below.some(Q => Q.id === b));
-    l.setAttribute('stroke', on ? '#ff7a66' : '#fff'); l.setAttribute('stroke-width', on ? 3 : 1.2); l.setAttribute('stroke-opacity', on ? 1 : .4);
+    l.setAttribute('stroke', on ? 'var(--coral)' : '#fff'); l.setAttribute('stroke-width', on ? 3 : 1.2); l.setAttribute('stroke-opacity', on ? 1 : .4);
   });
   const [g, m] = names(P);
   $('alg').innerHTML = `${P.head || '𝒜 = ' + P.A.map(anyon).join(' ⊕ ')}<small>${g}${m ? `, or ${m}` : ''}</small>`;

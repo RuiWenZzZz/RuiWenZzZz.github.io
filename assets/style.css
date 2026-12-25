@@ -46,6 +46,16 @@ h1{font-size:clamp(2.75rem,7vw,4.25rem);line-height:1;letter-spacing:-.02em;font
 .slide>span{display:block;text-align:center;font-size:1rem;line-height:1.4;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.18em;text-wrap:balance}
 .slide:hover>span{text-decoration-thickness:2px}
 
+/* The small fortress at the foot of the header, which leads to the villain edition */
+header:has(.teaser){padding-bottom:0}
+.teaser{display:flex;justify-content:flex-end;margin-top:1rem}
+.teaser a{display:flex;align-items:center;gap:.9rem;overflow:clip;text-decoration:none}
+.teaser span{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.18em}
+.teaser svg{display:block;width:6.5rem;transform:translateY(30%);transition:transform .35s}
+.teaser a:hover svg,.teaser a:focus-visible svg{transform:none}
+@media(hover:none){.teaser svg{transform:translateY(12%)}}
+@media(prefers-reduced-motion:reduce){.teaser svg{transform:none;transition:none}}
+
 main{padding-block:clamp(2.5rem,6vw,4rem)}
 h2{font-size:2rem;line-height:1.15;font-weight:600;letter-spacing:-.01em;scroll-margin-top:1.5rem}
 h3{font-size:1.125rem;line-height:1.6;font-weight:600}
@@ -95,4 +105,4 @@ address{font-style:normal}
   nav .name{flex-basis:100%}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-@media print{header,footer{background:none;color:#000}header a,footer a{color:#000}.top,.slides{display:none}.hero{display:block}article{break-inside:avoid}}
+@media print{header,footer{background:none;color:#000}header a,footer a{color:#000}.top,.slides,.teaser{display:none}.hero{display:block}article{break-inside:avoid}}

@@ -1,0 +1,10 @@
+---
+layout: villain
+---
+{%- comment -%} The villain edition of the interactive pages. Their content is in _includes/interactive. Title, authors and links come from _data/papers.yml. {%- endcomment -%}
+{%- assign p = site.data.papers | where: "id", page.paper | first -%}
+<section class="stage">
+<div class="wrap">
+{% if p.decree %}<p class="proclaim">{{ p.decree }}</p>{% endif %}
+<p class="byline"><span>{{ p.authors }}</span> <span>{{ p.date }}</span> <a href="https://arxiv.org/abs/{{ p.arxiv }}">arXiv:{{ p.arxiv }}</a></p>
+{{ content }}

@@ -1,0 +1,38 @@
+---
+layout: villain
+---
+{%- comment -%} The texts are in villain/index.md. Papers, notes and software come from the _data folder. {%- endcomment -%}
+{%- assign photo = site.static_files | where: "path", "/photo.jpg" | first -%}
+{%- assign count = site.data.papers | size -%}
+{%- assign numbers = "Zero,One,Two,Three,Four,Five,Six,Seven,Eight,Nine,Ten,Eleven,Twelve,Thirteen,Fourteen,Fifteen,Sixteen,Seventeen,Eighteen,Nineteen,Twenty" | split: "," -%}
+<main>
+<section class="band" id="research">
+<div class="wrap">
+<h2>Research</h2>
+{% if photo %}<img class="photo" src="{{ photo.path | relative_url }}" alt="{{ site.title }}">{% endif %}
+<div class="about">{{ page.about | markdownify }}</div>
+<div class="plates">
+{% for r in page.research %}
+<section class="plate">
+{% if r.emblem == "sym" %}{% include villain/emblem-sym.svg %}{% elsif r.emblem == "mix" %}{% include villain/emblem-mix.svg %}{% elsif r.emblem == "gap" %}{% include villain/emblem-gap.svg %}{% endif %}
+<h3>{{ r.title }}</h3>
+<div class="text">{{ r.text | markdownify }}</div>
+</section>
+{% endfor %}
+</div>
+</div>
+</section>
+<section class="band papers" id="papers">
+<div class="wrap">
+<div class="head"><h2>Papers</h2><p>{{ numbers[count] | default: count }} proclamations. Peer review was permitted.</p></div>
+{% for p in site.data.papers %}{% include villain/paper.html p=p %}{% endfor %}
+</div>
+</section>
+<section class="band notelist" id="notes">
+<div class="wrap">
+<div class="head"><h2>Notes</h2></div>
+{% include villain/notes.html %}
+</div>
+</section>
+</main>
+<script src="{{ '/assets/math.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>

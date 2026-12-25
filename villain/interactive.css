@@ -1,0 +1,24 @@
+/* The villain edition of the interactive pages. Loaded after assets/interactive.css, and changes only its look. */
+:root{--tint:#1d4a36;--rule:#3c6351;--edge:#7d8c89;--c1:#f0b84a;--c2:#6fcf97;--c3:#c3d0cc}
+@media(prefers-color-scheme:dark){:root{--tint:#1d4a36;--rule:#3c6351;--edge:#7d8c89;--c1:#f0b84a;--c2:#6fcf97;--c3:#c3d0cc}}
+body{font-family:"STIX Two","STIX Math",Georgia,serif}
+h1,h2,h3{font-family:"Grenze Gotisch","STIX Two","STIX Math",serif}
+/* Formulas in headings keep the text font. */
+h2 i,h2 sub,h2 sup,h3 i,h3 sub,h3 sup,.picked h2{font-family:"STIX Two","STIX Math",serif}
+.picked h2{font-size:2rem;line-height:1.15;font-weight:600}
+.inter h2,.last h2{font-size:clamp(2.1rem,4vw,2.75rem);line-height:1}
+h3{font-size:1.5rem;line-height:1.15;font-weight:600}
+.cards h3{font-family:inherit}.picks h3{font-size:1.375rem}
+.ask h2{font-size:clamp(2rem,4vw,2.5rem);line-height:1}
+.inner h1{font-size:clamp(2.5rem,6vw,4rem);text-wrap:balance}
+.inner{padding-bottom:1rem}
+main.panels{background:var(--page)}
+footer.band{margin-top:17px}
+main.panels{margin-bottom:-17px;padding-bottom:17px}
+.groups button,.jump button,.seg button,#types button,#dchain span,#tip{border-radius:2px}
+.tabs button{border-radius:2px 2px 0 0}.zone{border-radius:4px}
+.hasse .full,.tabs button[aria-selected=true],#braid .m,.graph .full{color:#103527}
+#types .dark{fill:#103527}
+.hasse button[aria-pressed=true],.graph button[aria-pressed=true],#dchain .hol,#braid .j,#braid .clear,#tags span.dark,#times button[aria-pressed=true],#linear button[aria-pressed=true],#codes button[aria-pressed=true]{color:#0c1a14}
+/* The selected phase sits on an iron plate, light with dark text. */
+.picked{--page:#c6d1cd;--ink:#0c1a14;--soft:#2f3d38;--tint:#a3b1ad;--rule:#7d8c89;--link:#0c3a26;--c1:#6b3f00;--c2:#0c4a30;--c3:#35423e;color:var(--ink)}

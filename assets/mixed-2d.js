@@ -105,7 +105,7 @@ function drawBraid() {
 }
 function readCell(a, b) {
   const L = T.lines;
-  if (a === undefined) { const t = P.clear.filter(k => k).length; $('cell').innerHTML = `${T.lines.length === 9 ? 'The normalized <i>S</i>-matrix: the phase from taking one line around another, averaged over their fusion channels. White is −1 and pale is +1. Two <i>σ</i> lines fuse to 1 or <i>ψ</i> with opposite phases, which average to 0' : `The phase from taking one line around another${T.lines.length > 9 ? ', with columns in the same order as rows' : ''}. White is −1, pale is +1${now === 'half' ? ', and <i>i</i> or −<i>i</i> is written in' : ''}`}. ${P.keep.length < L.length ? 'Faint cells belong to lines lost to decoherence. ' : ''}${t ? 'Coral marks the transparent lines, which braid trivially with everything left.' : 'No line is transparent.'}`; return; }
+  if (a === undefined) { const t = P.clear.filter(k => k).length; $('cell').innerHTML = `${T.lines.length === 9 ? 'The normalized <i>S</i>-matrix: the phase from taking one line around another, averaged over their fusion channels. White is −1 and pale is +1. Two <i>σ</i> lines fuse to 1 or <i>ψ</i> with opposite phases, which average to 0' : `The phase from taking one line around another${T.lines.length > 9 ? ', with columns in the same order as rows' : ''}. White is −1, pale is +1${now === 'half' ? ', and <i>i</i> or −<i>i</i> is written in' : ''}`}. ${P.keep.length < L.length ? 'Faint cells belong to lines lost to decoherence. ' : ''}${t ? (document.documentElement.dataset.accent ? 'Gold' : 'Coral') + ' marks the transparent lines, which braid trivially with everything left.' : 'No line is transparent.'}`; return; }
   const on = P.keep.includes(a) && P.keep.includes(b), v = T.value(a, b);
   $('cell').innerHTML = on ? `${L[a].name} around ${L[b].name}: ${v === '+' ? '+1, no effect' : v === '0' ? 'average 0, because the phases of the fusion channels cancel' : v === '−' ? '−1' : v.replace('i', '<i>i</i>')}.` : `${P.keep.includes(a) ? L[b].name : L[a].name} does not survive in this phase.`;
 }
@@ -114,7 +114,7 @@ function readCell(a, b) {
 const tag = p => !T.q ? '' : `<small>${p.half ? '½, ' : ''}${p.strong ? (p.square ? `${i('s')}² = ${p.square}${p.twist ? ', twisted' : ''}` : 'strong') : 'SWSSB'}</small>`;
 function drawGraph() {
   document.querySelector('.graph').innerHTML = `<svg aria-hidden="true"></svg>` + T.phases.map(p => `<button data-n="${p.n}" class="${p.pure ? 'full' : p.easy ? '' : 'intr'}" style="left:${p.spot[0]}%;top:${p.spot[1]}%">${p.name}${tag(p)}</button>`).join('');
-  $('gkey').innerHTML = `The channel graph, with ${T.parent} at the top. Arrows are local channels${T.q ? ' that respect the strong symmetry' : ''}, and coral ones run both ways. White phases are pure, and dashed ones are intrinsically mixed. Phases out of reach from the selected one are dimmed.${now === 'half' ? ` ½ marks an anyon with half a charge, and ${i('s')} is the symmetry flux.` : ''}${T.q ? ' SWSSB means that ℤ<sub>2</sub> is broken from strong to weak.' : ''}`;
+  $('gkey').innerHTML = `The channel graph, with ${T.parent} at the top. Arrows are local channels${T.q ? ' that respect the strong symmetry' : ''}, and ${document.documentElement.dataset.accent || 'coral'} ones run both ways. White phases are pure, and dashed ones are intrinsically mixed. Phases out of reach from the selected one are dimmed.${now === 'half' ? ` ½ marks an anyon with half a charge, and ${i('s')} is the symmetry flux.` : ''}${T.q ? ' SWSSB means that ℤ<sub>2</sub> is broken from strong to weak.' : ''}`;
 }
 function drawEdges() {
   const box = document.querySelector('.graph'), svg = box.querySelector('svg'), W = box.clientWidth, H = box.clientHeight; if (!W) return;
@@ -123,7 +123,7 @@ function drawEdges() {
   const tip = ([x, y], [u, v], c) => { const d = Math.hypot(x - u, y - v), p = (x - u) / d, q = (y - v) / d; return `<path d="M${x} ${y}L${x - 9 * p + 4.5 * q} ${y - 9 * q - 4.5 * p}L${x - 9 * p - 4.5 * q} ${y - 9 * q + 4.5 * p}Z" fill="${c}"/>`; };
   svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
   const live = new Set([P.n, ...P.to]);
-  svg.innerHTML = T.edges.map(([a, b, two]) => { const s = clip(nodes[a], nodes[b]), e = clip(nodes[b], nodes[a]), c = two ? '#ff7a66' : '#fff', on = live.has(a) && live.has(b); return `<g opacity="${on ? (two ? 1 : .85) : .25}"><path d="M${s}L${e}" stroke="${c}" stroke-width="${two ? 3 : 1.6}"/>${tip(e, s, c)}${two ? tip(s, e, c) : ''}</g>`; }).join('');
+  svg.innerHTML = T.edges.map(([a, b, two]) => { const s = clip(nodes[a], nodes[b]), e = clip(nodes[b], nodes[a]), c = two ? 'var(--coral)' : '#fff', on = live.has(a) && live.has(b); return `<g opacity="${on ? (two ? 1 : .85) : .25}"><path d="M${s}L${e}" stroke="${c}" stroke-width="${two ? 3 : 1.6}"/>${tip(e, s, c)}${two ? tip(s, e, c) : ''}</g>`; }).join('');
 }
 
 /* ---- the facts about a phase ---- */

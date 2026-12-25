@@ -6,12 +6,14 @@
 #   journal, doi, link    optional
 #   interactive  optional: the address of its interactive page (see the "interactive" folder)
 #   picture  optional: upload the file to the "pictures" folder and write its name here
+#   decree   optional: the gold line above the title in the villain edition
 #   formula  optional: an image in the "formulas" folder, shown under the picture on the main page
 #   caption  the line under the picture
 #   alt      what the picture shows, for readers who cannot see it
 
 - id: mixed-and-gapless
   title: "Mixed-State and Gapless Topological Phases: a Unified Framework"
+  decree: "Two problems came before Wen. One left."
   authors: with Alison Warman, Francisco Divi, Dominic V. Else and Sakura Schafer-Nameki
   date: December 2026
   arxiv: "2612.02573"
@@ -33,6 +35,7 @@
 
 - id: qca
   title: "Non-Invertible Symmetries on Tensor-Product Hilbert Spaces and Quantum Cellular Automata"
+  decree: "The tensor product refused. It was persuaded."
   authors: with Kansei Inamura and Sakura Schafer-Nameki
   date: May 2026
   arxiv: "2605.15194"
@@ -54,6 +57,7 @@
 
 - id: time-reversal
   title: "Categorical Time-Reversal Symmetries"
+  decree: "Time answers to Wen in both directions."
   authors: with Sakura Schafer-Nameki
   date: March 2026
   arxiv: "2603.28720"
@@ -74,6 +78,7 @@
 
 - id: fusion-2-categories
   title: "Topological Holography for <span class='nowrap'>2+1-D</span> Gapped and Gapless Phases with Generalized Symmetries"
+  decree: "Surfaces, lines and points will kneel, in that order."
   date: March 2025
   arxiv: "2503.13685"
   summary: >-
@@ -93,6 +98,7 @@
 
 - id: string-condensation
   title: "String condensation and topological holography for 2+1D gapless SPT"
+  decree: "The anyons were merely the beginning."
   date: August 2024
   arxiv: "2408.05801"
   summary: >-
@@ -110,6 +116,7 @@
 
 - id: fermions
   title: "Topological holography for fermions"
+  decree: "The fermions, too, have been dealt with."
   authors: with Weicheng Ye and Andrew C. Potter
   date: April 2024
   arxiv: "2404.19004"
@@ -129,6 +136,7 @@
 
 - id: classification
   title: "Classification of 1+1D gapless symmetry protected phases via topological holography"
+  decree: "There is a list. Every phase is on it."
   authors: with Andrew C. Potter
   date: October 2023
   arxiv: "2311.00050"
@@ -152,6 +160,7 @@
 
 - id: bulk-boundary
   title: "Bulk-boundary correspondence for intrinsically-gapless SPTs from group cohomology"
+  decree: "Under questioning, the edge confessed to the anomaly."
   authors: with Andrew C. Potter
   date: August 2022
   arxiv: "2208.09001"
@@ -172,6 +181,7 @@
 
 - id: thesis
   title: "On gapless topological phases and their holographic duals"
+  decree: "The day the title became Doctor."
   date: November 2025
   link: https://open.library.ubc.ca/collections/24/items/1.0450812
   source: PhD thesis, University of British Columbia

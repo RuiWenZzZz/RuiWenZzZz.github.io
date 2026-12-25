@@ -1,0 +1,102 @@
+/* The villain edition, under /villain/. The main site has its own stylesheet, assets/style.css. */
+@font-face{font-family:"Grenze Gotisch";src:url(grenze-gotisch.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"STIX Two";src:url(../assets/stix-two.woff2) format("woff2");font-weight:400 700;font-display:swap}
+@font-face{font-family:"STIX Two";src:url(../assets/stix-two-italic.woff2) format("woff2");font-weight:400 700;font-style:italic;font-display:swap}
+@font-face{font-family:"STIX Two Math";src:url(../assets/stix-two-math-tex.woff2) format("woff2");font-display:swap}
+
+/* Colours: change them here and the whole site follows. The drawings in _includes and pictures carry their own. */
+:root{color-scheme:dark;
+  --night:#0c1a14; --storm:#1b4a35; --green:#14402d; --moss:#1f5a3e;
+  --iron:#a3b1ad; --steel:#7d8c89; --dark:#35423e; --gold:#f0b84a; --coral:var(--gold);
+  --ink:#eaf4ec; --soft:#b4cbbb; --band:#1b4a35; --page:#103527; --link:#eaf4ec}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:5.5rem;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--night);color:var(--ink);font:400 1.125rem/1.55 "STIX Two",Georgia,serif;overflow-x:clip;overflow-wrap:break-word}
+math{font-family:"STIX Two Math",math}.nowrap{white-space:nowrap}
+a{color:inherit;text-underline-offset:.18em;text-decoration-thickness:1px}a:hover{text-decoration-thickness:2px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{max-width:74rem;margin:auto;padding-inline:clamp(1.25rem,4vw,2.5rem)}
+h1,h2,h3,.proclaim,nav,.slide .cap{font-family:"Grenze Gotisch","STIX Two",serif}
+h1,h2,h3{text-wrap:balance;margin:0}p{text-wrap:pretty}
+h2{font-size:clamp(2.75rem,6vw,4rem);line-height:.95;font-weight:700}
+/* battlements along the top of a band */
+.band{position:relative;padding-block:clamp(3rem,6vw,5rem)}
+.band::before{content:"";position:absolute;inset:-17px 0 auto;height:18px;background:repeating-linear-gradient(90deg,var(--b) 0 34px,#0000 34px 62px)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* Menu */
+.menu{position:sticky;top:0;z-index:10;background:var(--night)}
+nav{display:flex;flex-wrap:wrap;align-items:center;gap:0 1.75rem;font-size:1.375rem;font-weight:500}
+nav a{text-decoration:none;padding-block:.65rem}nav a:hover{text-decoration:underline}
+.voice{display:grid;place-items:center;margin-left:auto;font-size:1.125rem;color:var(--night);background:var(--gold);min-height:44px;padding:0 1.1rem;margin-block:.35rem;cursor:pointer;clip-path:polygon(9px 0,calc(100% - 9px) 0,100% 50%,calc(100% - 9px) 100%,9px 100%,0 50%)}
+.voice:hover{background:#ffd27a;text-decoration:none!important}
+@media(max-width:34rem){nav{column-gap:1.1rem;font-size:1.25rem}.voice{order:-2;margin-left:0;white-space:nowrap}nav .name{order:-3}nav .name~.voice{margin-left:auto}nav::after{content:"";order:-1;flex-basis:100%}.menu{top:-3.45rem}html{scroll-padding-top:5rem}}
+
+/* Header: the keep on the main page, storm clouds on the others */
+header{position:relative;isolation:isolate;overflow:clip;background:var(--storm)}
+.sky{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+.clouds{position:absolute;inset:0 0 auto;width:100%;height:10.5rem;z-index:-1}
+.inner{display:flow-root;padding-bottom:clamp(2.5rem,5vw,4rem)}.inner h1{font-size:clamp(3rem,7vw,5rem);line-height:.9;margin:clamp(3.5rem,7vw,5.5rem) 0 0}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);gap:clamp(1.5rem,4vw,4rem);align-items:end;padding-top:clamp(1.5rem,3vw,2.5rem)}
+.who{align-self:center;padding-bottom:7rem}
+.hero h1{font-size:clamp(4.5rem,11vw,8.5rem);line-height:.8;font-weight:800;margin-bottom:1.5rem}
+.position{margin:0 0 1.25rem;line-height:1.4}
+.intro{font-size:1.375rem;line-height:1.4;margin:0 0 1.5rem}
+.links{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;margin:0}
+.keep{position:relative}.fort{display:block;width:100%;height:auto;overflow:visible}
+.slides{position:absolute;inset:0}
+.slide{position:absolute;inset:0;text-decoration:none;transition:opacity .5s;pointer-events:none}
+.slide[hidden]{display:block;visibility:hidden;opacity:0;transition:opacity .5s,visibility 0s .5s}
+.pane{position:absolute;left:21.25%;width:57.5%;top:51.6%;pointer-events:auto}.pane img{display:block;width:100%;height:auto}
+.pane img+img{width:86%;margin:-3% auto 0}
+.capbox{height:5.25rem}
+.cap{position:absolute;top:100%;left:-9%;right:-9%;clip-path:polygon(8% 0,92% 0,95.5% 26%,97% 22%,100% 100%,0 100%,2.5% 34%,5% 30%);height:5.25rem;display:grid;place-content:center;text-align:center;font-size:1.3125rem;font-weight:500;line-height:1.15;text-wrap:balance;background:var(--night);padding-inline:12%;pointer-events:auto;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.18em}
+.bolt{opacity:0;animation:strike 11s 1.2s infinite}
+@keyframes strike{0%{opacity:0}1%{opacity:1}9%,100%{opacity:0}}
+@media(prefers-reduced-motion:reduce){.bolt{opacity:1}}
+@media(max-width:46rem){.hero{grid-template-columns:minmax(0,1fr)}.who{padding-bottom:2.5rem}.keep{max-width:34rem;width:100%;margin:auto}}
+
+/* Research: iron plates */
+#research{--b:var(--steel);background:var(--steel);color:#0c1a14;margin-top:17px}
+#research .photo{float:left;width:11rem;height:auto;margin:0 2rem 1rem 0}
+.about p,.plate .text p{margin:0}
+.about{font-size:1.375rem;line-height:1.4;max-width:46rem;margin:0 0 clamp(2.5rem,5vw,4rem)}
+#research h2{margin-bottom:1.25rem}
+.plates{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.5rem}
+.plate{--c:22px;background:radial-gradient(circle at 30px 30px,var(--dark) 5px,#0000 6px),radial-gradient(circle at calc(100% - 30px) 30px,var(--dark) 5px,#0000 6px),radial-gradient(circle at 30px calc(100% - 30px),var(--dark) 5px,#0000 6px),radial-gradient(circle at calc(100% - 30px) calc(100% - 30px),var(--dark) 5px,#0000 6px),linear-gradient(100deg,#b9c5c1 50%,var(--iron) 50%);padding:2.25rem 2rem 3.25rem;clip-path:polygon(var(--c) 0,calc(100% - var(--c)) 0,100% var(--c),100% calc(100% - var(--c)),calc(100% - var(--c)) 100%,var(--c) 100%,0 calc(100% - var(--c)),0 var(--c))}
+.plate p{margin:0;line-height:1.5}.plate h3{font-size:2rem;line-height:1;font-weight:700;margin:1.25rem 0 .75rem}
+.emb{display:block;width:7.5rem;margin:auto}.emb .f,.emb .s{fill:var(--gold);stroke:none}.emb .w{stroke-width:4;stroke:var(--ink)}
+@media(max-width:62rem){.plates{grid-template-columns:minmax(0,1fr)}.plate{display:grid;grid-template-columns:7.5rem minmax(0,1fr);column-gap:2rem;padding-block:2.75rem}.plate .emb{grid-row:1/3}.plate h3{margin-top:0}.plate .text{grid-column:2}}
+@media(max-width:36rem){.plate{display:block}.plate h3{margin-top:1.25rem}}
+
+/* Papers, notes and software */
+#papers,.papers{--b:var(--green);background:var(--green)}#notes,.notelist{--b:var(--moss);background:var(--moss)}
+.head{display:flex;flex-wrap:wrap;align-items:baseline;gap:.5rem 2rem;margin-bottom:clamp(2rem,4vw,3.25rem)}.head p{margin:0;font-size:1.375rem}
+article{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1fr);gap:1.25rem clamp(2rem,4vw,3.5rem);align-items:start}
+article+article{margin-top:clamp(3.25rem,6vw,4.75rem)}
+figure{margin:0}.frame{padding:22px;background:var(--steel);position:relative;clip-path:polygon(18px 0,calc(100% - 18px) 0,100% 18px,100% calc(100% - 18px),calc(100% - 18px) 100%,18px 100%,0 calc(100% - 18px),0 18px)}
+.frame::before,.frame::after{content:"";position:absolute;left:34px;right:34px;height:10px;background:radial-gradient(circle at 5px 5px,var(--dark) 4.5px,#0000 5px) 0 0/calc((100% - 10px)/5) 10px}
+.frame::before{top:6px}.frame::after{bottom:6px}
+.frame img{display:block;width:100%;height:auto}
+figcaption{margin-top:.75rem;color:var(--soft);font-size:1rem;line-height:1.45;text-wrap:pretty}
+.proclaim{font-size:1.5rem;line-height:1.1;font-weight:500;color:var(--gold);margin:0 0 .6rem}
+article h3{font-size:clamp(1.75rem,3vw,2.125rem);line-height:1.05;font-weight:600;margin-bottom:.75rem;text-wrap:pretty}
+article h3 a{text-decoration:none}article h3 a:hover{text-decoration:underline}
+article p{margin:0 0 1rem}.authors{color:var(--soft)}sub{line-height:0}
+article .refs{display:flex;flex-wrap:wrap;gap:.25rem 1.25rem;margin:0;color:var(--soft)}.refs a{color:var(--ink)}
+@media(max-width:46rem){article{grid-template-columns:minmax(0,1fr)}}
+
+/* Contact */
+footer{--b:var(--night);background:var(--night)}
+.court{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1.5rem 3rem;align-items:start}
+address{font-style:normal}address a{font-size:1.5rem}.court p{font-size:1.375rem;margin:.75rem 0 0;color:var(--gold);font-family:"Grenze Gotisch",serif}
+@media(max-width:46rem){.court{grid-template-columns:minmax(0,1fr)}}
+
+@media print{:root{--ink:#000;--soft:#333;--page:#fff;--link:#000}body,header,.band,.plate,.stage{background:none!important;color:#000}.menu,.sky,.clouds,.keep,.capbox,.band::before{display:none!important}.hero{display:block}article{break-inside:avoid}}
+
+/* Pages other than the main one */
+nav .name{font-weight:700;margin-right:.75rem}
+nav a[aria-current]{text-decoration:underline}
+.stage .proclaim{margin:0}
+/* A picture without a recoloured copy in villain/pictures: blue becomes green and coral becomes gold here. */
+.tint{filter:url(#villain-tint)}

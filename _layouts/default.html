@@ -31,6 +31,7 @@
 <div class="wrap">
 {% if home %}{% include hero.html %}{% else %}<h1>{{ page.title }}</h1>{% endif %}
 </div>
+{% if home %}{% include teaser.html %}{% endif %}
 </header>
 {{ content }}
 <footer id="contact">
