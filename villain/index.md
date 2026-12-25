@@ -32,7 +32,7 @@ research:
       [fusion 2-categories](#fusion-2-categories) that appear in 2+1 dimensions, and compels
       these structures to exist on the lattice, in models that obey them. Of late, Wen
       contemplates the interplay between internal generalized symmetries and
-      [quantum cellular automata](#qca), which can be regarded as non-internal symmetries.
+      [quantum cellular automata](#qca).
   - title: Mixed-state phases
     emblem: mix
     text: >-

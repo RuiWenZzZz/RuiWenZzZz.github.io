@@ -18,7 +18,7 @@ I work in Sakura Schafer-Nameki's group in Oxford. I did my PhD at the Universit
 
 ### Generalized symmetries
 
-The symmetries of a quantum system need not form a group. In general they are described by higher categories, and I study this description, from [time-reversal symmetries](papers/#time-reversal) to the [fusion 2-categories](papers/#fusion-2-categories) that appear in 2+1 dimensions. I also care about realizing these higher-categorical structures on the lattice, and about the models that have them as symmetries. More recently I have been thinking about the interplay between internal generalized symmetries and [quantum cellular automata](papers/#qca), which can be regarded as non-internal symmetries.
+The symmetries of a quantum system need not form a group. In general they are described by higher categories, and I study this description, from [time-reversal symmetries](papers/#time-reversal) to the [fusion 2-categories](papers/#fusion-2-categories) that appear in 2+1 dimensions. I also care about realizing these higher-categorical structures on the lattice, and about the models that have them as symmetries. More recently I have been thinking about the interplay between internal generalized symmetries and [quantum cellular automata](papers/#qca).
 
 ### Mixed-state phases
 
