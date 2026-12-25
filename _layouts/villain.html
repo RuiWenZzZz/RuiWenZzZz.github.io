@@ -12,7 +12,7 @@
 <meta name="description" content="{{ page.description | default: site.description }}">
 <meta name="robots" content="noindex">
 <link rel="canonical" href="{{ classic | absolute_url }}">
-<meta name="theme-color" content="#0c1a14">
+<meta name="theme-color" content="#050a08">
 <meta property="og:title" content="{{ page.title }} – {{ site.title }}">
 <meta property="og:description" content="{{ page.description | default: site.description }}">
 <meta property="og:image" content="{{ '/villain/card.png' | absolute_url }}">
@@ -23,7 +23,7 @@
 {% if page.paper %}<link rel="stylesheet" href="{{ '/villain/interactive.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 {% endif %}</head>
 <body>
-<div class="menu">
+<div class="menu{% if home %} over{% endif %}">
 <nav class="wrap" aria-label="Main">
 {% unless home %}<a class="name" href="{{ base }}">{{ site.title }}</a>{% endunless %}
 <a href="{{ base }}#research">Research</a>
@@ -33,16 +33,20 @@
 <a class="voice" href="{{ classic | relative_url }}">Speak plainly</a>
 </nav>
 </div>
-<header>
-{% if home %}{% include villain/sky.svg %}{% include villain/hero.html %}{% else %}{% include villain/clouds.svg %}<div class="wrap inner"><h1>{{ page.title }}</h1></div>{% endif %}
-</header>
+{% if home %}<header class="hall">
+{% include villain/hero.html %}
+{% else %}<header>
+<div class="wrap inner"><h1>{{ page.title }}</h1></div>
+{% endif %}</header>
 {{ content }}
-<footer id="contact" class="band">
+<footer id="contact" class="gate">
+<canvas aria-hidden="true"></canvas>
 <div class="wrap court">
-<div><h2>Contact</h2><p>Petitions are heard by email. Kneeling is optional.</p></div>
+<h2>Contact</h2><p>Petitions are heard by email. Kneeling is optional.</p>
 {% include contact.html %}
 </div>
 </footer>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="villain-tint" color-interpolation-filters="sRGB"><feColorMatrix values="0.983 -0.012 -0.029 0 -0.024 0.332 0.659 -0.181 0 0.146 -0.468 1.708 -0.426 0 0.111 0 0 0 1 0"/></filter></svg>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="villain-tint" color-interpolation-filters="sRGB"><feColorMatrix values="1.045 -0.052 -0.020 0.000 -0.071 0.516 0.658 -0.186 0.000 -0.035 -0.328 1.694 -0.427 0.000 -0.022 0 0 0 1 0"/></filter></svg>
+<script src="{{ '/villain/scene.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
 </body>
 </html>

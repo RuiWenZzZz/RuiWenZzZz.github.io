@@ -22,8 +22,9 @@ The fortress at `/villain/` is a second edition of this site. The small fortress
 
 - Papers, notes and interactive pages come from the same files as the main site, so a change there reaches both.
 - The `decree:` line of a paper or note is the gold sentence above its title, and `decree_summary:` replaces its summary. Both are shown only there, and both are optional.
-- A new picture turns green and gold by itself. A hand-coloured copy can go in `villain/pictures`, under the same name.
-- Its own text is in `villain/index.md`, and its colours are in `villain/style.css`. The drawings are in `_includes/villain`.
+- A new picture turns black and gold by itself. A hand-coloured copy can go in `villain/pictures`, under the same name.
+- Its own text is in `villain/index.md`, and its colours are in `villain/style.css`.
+- The opening, the throne hall and the storm are drawn by `villain/scene.js`. The pictures they use are in `villain/scene`, rendered from a 3D model: `tools/fortress.py` and `tools/hall.py` (Blender).
 - To take the link off the main page, delete the line with `teaser.html` in `_layouts/default.html`.
 
 The site as it was before this edition is in the branch `classic-site`.

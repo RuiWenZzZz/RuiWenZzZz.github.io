@@ -2,4 +2,4 @@
 title: Rui Wen
 description: Rui Wen, theoretical physicist at the Mathematical Institute, University of Oxford. Generalized symmetries, mixed-state phases and gapless phases.
 email: "rui.wen@maths.ox.ac.uk"   # shown under Contact; leave the quotes empty to hide it
-exclude: [README.md, notes/README.md, pictures/README.md]
+exclude: [README.md, tools, notes/README.md, pictures/README.md]
