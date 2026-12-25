@@ -20,8 +20,8 @@ h2{font-size:clamp(2.5rem,6vw,4.25rem);line-height:1;font-weight:600;background:
 
 /* Menu */
 .menu{position:sticky;top:0;z-index:10;background:linear-gradient(#050a08f2,#050a08cc);box-shadow:0 1px 0 #e9b65433}
-.over{position:fixed;inset:0 0 auto;background:linear-gradient(#030605cc,#0000);box-shadow:none}
-.over.solid{background:linear-gradient(#050a08f7,#050a08d9);box-shadow:0 1px 0 #e9b65433}
+.menu.over{position:fixed;inset:0 0 auto;background:linear-gradient(#030605cc,#0000);box-shadow:none}
+.menu.over.solid{background:linear-gradient(#050a08f7,#050a08d9);box-shadow:0 1px 0 #e9b65433}
 nav{display:flex;flex-wrap:wrap;align-items:center;gap:0 1.75rem;font-size:1rem;font-weight:500}
 nav a{text-decoration:none;padding-block:.85rem}nav a:hover{color:var(--gold)}
 nav .name{font-weight:700;margin-right:.75rem}
@@ -47,7 +47,7 @@ header{position:relative;overflow:clip;background:linear-gradient(#050a0866,var(
 .creed{position:absolute;z-index:2;inset:auto 0 11svh;margin:auto;padding-inline:1.5rem;max-width:54rem;text-align:center;font-size:clamp(1.3rem,2.5vw,1.9rem);line-height:1.4;text-shadow:0 1px 22px #000,0 0 6px #000;opacity:calc((var(--p,0) - .42)*5);translate:0 calc((1 - var(--p,0))*9vh)}
 .who>*{transition:opacity 1.1s,translate 1.4s cubic-bezier(.1,.8,.2,1),scale 1.4s cubic-bezier(.1,.8,.2,1)}
 .opening .who>*{opacity:0;translate:0 1.5rem}.opening .who h1{translate:0;scale:1.18}.opening{--p:0}
-.over{transition:opacity 1.2s}body:has(.opening) .over{opacity:0;pointer-events:none}
+.menu.over{transition:opacity 1.2s}body:has(.opening) .over{opacity:0;pointer-events:none}
 .awake .position{transition-delay:.7s}.awake .links{transition-delay:1.1s}
 .skip{position:absolute;z-index:2;right:max(1.25rem,env(safe-area-inset-right));bottom:1.25rem;display:none;min-height:44px;padding:0 1rem;border:0;background:none;color:#b9d6c5;font:500 1rem Cinzel,serif;cursor:pointer}.opening .skip{display:block}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.hall{height:auto}.stagebox{position:relative}.creed{position:relative;inset:auto;opacity:1;translate:none;padding:104svh 1.5rem 3rem}.who{opacity:1;translate:none}.stagebox{height:auto;background:var(--night) url(scene/hall.jpg) 50% 0/auto 100svh no-repeat}.stagebox canvas{height:100svh}.stagebox::after{inset:0 0 auto;height:100svh}.who{inset:auto;top:0;width:100%;height:100svh;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:2.5rem}}

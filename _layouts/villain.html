@@ -46,7 +46,7 @@
 {% include contact.html %}
 </div>
 </footer>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="villain-tint" color-interpolation-filters="sRGB"><feColorMatrix values="1.342 -0.936 0.225 0.000 -0.071 0.556 0.415 -0.073 0.000 -0.035 -0.166 1.106 -0.236 0.000 -0.022 0 0 0 1 0"/></filter></svg>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="villain-tint" color-interpolation-filters="sRGB"><feColorMatrix values="1.342 -0.936 0.225 0.000 -0.071 0.556 0.415 -0.073 0.000 -0.035 -0.166 1.106 -0.236 0.000 -0.022 0 0 0 1 0"/></filter>{% if page.paper %}<linearGradient id="brass" x1="0" y1="0" x2=".35" y2="1"><stop stop-color="#f6cf78"/><stop offset=".5" stop-color="#d99b30"/><stop offset="1" stop-color="#8f5c16"/></linearGradient>{% endif %}</svg>
 <script src="{{ '/villain/scene.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
 </body>
 </html>

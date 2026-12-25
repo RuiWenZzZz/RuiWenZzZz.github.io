@@ -24,3 +24,49 @@ main.panels{background:var(--night)}
 /* The gold of a heading must not hide the formulas in it. */
 .inter h2,.ask h2,.last h2{background:none;color:#f0d08a}
 .gate{min-height:80svh}
+
+/* The diagrams, in the colours of tools/diagrams.py: emerald lines and glass, bright points, brass accents, parchment labels. */
+:root{--line:#3fb37c;--faint:#3f8a67;--spark:#7fdfa9;--glass:#1f9a5e;--label:#d9c593;--brass:url(#brass) #d99b30}
+.tags span,.tags.ink span,#tags span.t:not(.dark),.zone p,#phases div span,#circuit text,#penta text{color:var(--label)}
+#penta text,#types text{fill:var(--label)}#penta text.anti{fill:var(--c1)}#types .dark{fill:#06100c}.plot text[fill="var(--ink)"]{fill:var(--label)}
+#box,#circuit,#penta,#quiche{filter:drop-shadow(0 0 5px #2fe08a40)}
+/* Buttons that are parts of a diagram, and the ones that choose what it shows */
+.hasse button,.graph button{border-color:var(--line);color:var(--label)}
+.hasse .full,.graph .full{background:var(--spark);border-color:var(--spark);color:#06100c}
+.hasse .intr,.graph .intr{border-color:var(--gold)}
+.hasse button[aria-pressed=true],.graph button[aria-pressed=true]{background:linear-gradient(160deg,#f6cf78,#d99b30 55%,#a86d1c);border-color:#ffe0a0;color:#06100c}
+.groups button,.jump button,.seg button{border-color:var(--faint)}
+.groups button[aria-pressed=true],.seg button[aria-pressed=true]{background:var(--spark);border-color:var(--spark);color:#06100c}.tabs button[aria-selected=true]{background:var(--line);border-color:var(--line);color:#06100c}
+.tabs{border-color:var(--line)}.ask .wrap::before{border-color:var(--faint)}
+.read th,.picked .read th,.facts th,.spread th,.cards{border-color:var(--faint)}
+input[type=range]{color:var(--faint)}
+input[type=range]::-webkit-slider-thumb{border-color:#ffe0a0}input[type=range]::-moz-range-thumb{border-color:#ffe0a0}
+/* Lines between the phases */
+.hasse line[stroke="#fff"]{stroke:var(--line);stroke-opacity:.7}
+.graph [stroke="#fff"]{stroke:var(--line)}.graph [fill="#fff"]{fill:var(--line)}
+#phases .faint{stroke:var(--line);stroke-opacity:.55}
+/* The sandwich */
+#box [fill="#fff"]{fill:var(--glass)}#box [stroke="#fff"]{stroke:var(--line)}
+#box [fill="#fff"][fill-opacity=".9"]{fill-opacity:.8}#box [fill="var(--coral)"]{fill:var(--brass)}
+#box [fill-opacity=".1"]{fill-opacity:.3}#box #cells path{fill:var(--spark)}
+/* Braiding */
+#braid b{color:var(--label)}
+#braid .p{background:#1f9a5e66}#braid .m{background:var(--spark)}#braid .j{background:#3fb37cb8}
+#braid .z{border-color:var(--line)}#braid .clear{background:var(--gold)}#braid .off{background:none;border-color:#3fb37c38}#braid b.off{border:0}
+/* The map of categories */
+.zone{border-color:var(--faint)}.z1{background:#1f9a5e24}.z2{background:#1f9a5e40}
+#times button[aria-pressed=true],#linear button[aria-pressed=true],#codes button[aria-pressed=true]{background:var(--gold);border-color:var(--gold)}
+/* The circuit */
+#circuit .wire{stroke:var(--line)}#circuit .spine{stroke:var(--faint)}#circuit .end{fill:var(--spark)}
+#circuit .wire.hot{stroke:var(--c1)}#circuit .end.hot{fill:var(--c1)}#circuit .end.half{fill:var(--page)}
+#circuit .line{stroke:var(--spark)}#circuit .split{fill:var(--spark)}#circuit .merge{stroke:var(--spark)}
+/* Rep(D4) */
+#dchain span:not(.hol) svg{color:var(--spark)}#dchain span:not(.hol) i{color:var(--label)}
+.bar span.on{background:var(--line);color:#06100c}
+/* Time reversal */
+#types button{border-color:var(--faint)}#types button:hover{background:#1f9a5e1f}#types button[aria-pressed=true]{background:#1f9a5e38;border-color:var(--spark)}
+#types .solid,#types .end{fill:var(--spark)}#types .open,#types .bar,#types .maps{stroke:var(--spark)}#types .other{fill:var(--glass);fill-opacity:.3}
+#penta .line{stroke:var(--spark)}#penta .line.anti{stroke:var(--c1)}
+#penta .move{stroke:var(--faint)}#penta .tip{fill:var(--faint)}#penta .move.hot{stroke:var(--c1)}#penta .tip.hot{fill:var(--c1)}
+#quiche .floor,#quiche .vac{fill:var(--glass)}#quiche .floor{fill-opacity:.2}#quiche .vac{fill-opacity:.36;stroke:var(--line)}#quiche .two{fill-opacity:.6}
+#quiche .edge{stroke:var(--line)}#quiche .anyon{stroke:var(--spark)}#quiche .end{fill:var(--spark)}#quiche .cross{stroke:#ffe0a0}
