@@ -47,10 +47,11 @@ h1{font-size:clamp(2.75rem,7vw,4.25rem);line-height:1;letter-spacing:-.02em;font
 .slide:hover>span{text-decoration-thickness:2px}
 
 /* The small fortress at the foot of the header, which leads to the villain edition */
-header:has(.teaser){padding-bottom:0}
-.teaser{display:flex;justify-content:flex-end;margin-top:1rem}
-.teaser a{display:flex;align-items:center;gap:.9rem;overflow:clip;text-decoration:none}
-.teaser span{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.18em}
+header:has(.teaser){position:relative}
+.teaser{position:absolute;right:clamp(.75rem,1.5vw,1.5rem);bottom:0}
+@media(max-width:46rem){header:has(.teaser){padding-bottom:0}.teaser{position:static;display:flex;justify-content:flex-end;margin-top:1rem;padding-right:.75rem}}
+.teaser a{display:flex;align-items:end;gap:.9rem;overflow:clip;text-decoration:none}
+.teaser span{padding-bottom:.3rem;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.18em}
 .teaser svg{display:block;width:6.5rem;transform:translateY(30%);transition:transform .35s}
 .teaser a:hover svg,.teaser a:focus-visible svg{transform:none}
 @media(hover:none){.teaser svg{transform:translateY(12%)}}
