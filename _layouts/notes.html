@@ -3,12 +3,12 @@ layout: default
 ---
 {%- comment -%} Entries come from _data/notes.yml. PDFs in the notes folder without an entry are listed by file name at the end. {%- endcomment -%}
 {%- assign pdfs = site.static_files | where: "extname", ".pdf" | where_exp: "f", "f.path contains '/notes/'" | sort: "basename" -%}
-{%- assign files = site.data.notes | map: "file" | join: "|" -%}
+{%- assign files = site.data.notes | map: "file" | compact | join: "|" -%}
 {%- assign plains = site.data.notes | map: "plain" | compact | join: "|" -%}
 {%- assign listed = "|" | append: files | append: "|" | append: plains | append: "|" -%}
 <main class="wrap papers">
 {% for n in site.data.notes %}
-{%- assign url = n.file | prepend: '/notes/' | relative_url %}
+{%- if n.interactive %}{% assign url = n.interactive | relative_url %}{% else %}{% assign url = n.file | prepend: '/notes/' | relative_url %}{% endif %}
 <article id="{{ n.id }}">
 {%- if n.picture %}
 <figure>
@@ -19,7 +19,7 @@ layout: default
 <div>
 <h2><a href="{{ url }}">{{ n.title }}</a></h2>
 {{ n.summary | markdownify }}
-<p class="refs"><span>{{ n.date }}</span> <a href="{{ url }}">{% if n.plain %}Stylish version{% else %}PDF{% endif %}{% if n.pages %}, {{ n.pages }} pages{% endif %}</a>
+<p class="refs"><span>{{ n.date }}</span> <a href="{{ url }}">{% if n.interactive %}Interactive page{% elsif n.plain %}Stylish version{% else %}PDF{% endif %}{% if n.pages %}, {{ n.pages }} pages{% endif %}</a>
 {%- if n.plain %} <a href="{{ n.plain | prepend: '/notes/' | relative_url }}">Plain version{% if n.plain_pages %}, {{ n.plain_pages }} pages{% endif %}</a>{% endif %}</p>
 </div>
 </article>

@@ -4,6 +4,7 @@
 # and change the text. A PDF that is not listed here still appears at the bottom of the page.
 #   id       short name for links to the note, such as /notes/#l-theory
 #   file     name of the PDF in the "notes" folder
+#   interactive  instead of file: the address of an interactive page, such as /walker-wang/
 #   pages    optional
 #   plain    optional: a second version of the same note, such as a plain layout, also in the
 #            "notes" folder; plain_pages is its number of pages
@@ -13,6 +14,37 @@
 #   caption  the line under the picture
 #   alt      what the picture shows, for readers who cannot see it
 # Formulas in the summary and caption are TeX between dollar signs, such as $L_3$.
+
+- id: walker-wang
+  title: "The Walker–Wang Model"
+  decree: "The strings braid. Wen counts."
+  date: December 2026
+  interactive: /walker-wang/
+  summary: >-
+    An interactive model on established results. The construction of Walker and Wang turns a
+    theory of anyons into a three-dimensional lattice model, whose ground state is a
+    superposition of closed string nets. Each net is weighted by its value as a braided
+    diagram. Here you can turn a net, flatten it into a knot diagram and evaluate it one move
+    at a time, for two input theories: three fermions, where every $F$ is 1, and the semion,
+    where it is not. The surface anyons of these models were studied by von Keyserlingk,
+    Burnell and Simon, and the three-fermion case by Burnell, Chen, Fidkowski and Vishwanath.
+  decree_summary: >-
+    An interactive model on established results. Walker and Wang took a theory of anyons and
+    raised it into a three-dimensional lattice model, whose ground state is a superposition of
+    closed string nets. Each net is weighted by its value as a braided diagram. Wen permits
+    you to turn a net, to crush it into a knot diagram, and to evaluate it one move at a time.
+    Two input theories await: three fermions, where every $F$ is 1, and the semion, which
+    shows no such mercy. The surface anyons of these models were studied by von Keyserlingk,
+    Burnell and Simon, and the three-fermion case by Burnell, Chen, Fidkowski and Vishwanath.
+    Wen has checked the signs. So should you.
+  picture: walker-wang.svg
+  caption: >-
+    A net of three fermions, laid flat. Four of its six crossings contribute $-1$, so its
+    value is $+1$.
+  alt: >-
+    Coral, white and light blue strings on a blue ground form a closed net with six crossings.
+    Each crossing shows which string passes over the other. At four white dots, strings of
+    three different colours meet.
 
 - id: l-theory
   title: "L-Theory and Clifford Quantum Cellular Automata"
