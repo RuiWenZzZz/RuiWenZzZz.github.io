@@ -485,7 +485,8 @@ function anim(dt){ // ease positions, crossings, tangents and colours toward the
  for(const[a,b]of[['fa','ft'],['ho','ht']]){const x=EV[b]-EV[a];if(x){EV[a]=Math.abs(x)<.01?EV[b]:EV[a]+kc*x;busy=true}}
  if(!busy)return;const raw=EV.raw;EV.raw=false;
  for(let v=0;v<n;v++){const c=vc[v];if(c<0){VX[v]=PX[v];VY[v]=PY[v]}else{const[a,b]=EV.cross[c].v,x=(PX[a]+PX[b])/2,y=(PY[a]+PY[b])/2;VX[v]=x+h[c]*(PX[v]-x);VY[v]=y+h[c]*(PY[v]-y)}}
- const seen=[],q=EV.a;for(let i=0;i<E.length;i++){const s=EV.S[i];if(!s.a&&!s.ta)continue;seen.push(i);const{p,q:r}=E[i],ax=VX[p],ay=VY[p],bx=VX[r],by=VY[r],m=.36*hyp(ax-bx,ay-by);
+ const seen=[],q=EV.a,sides=(EV.fa||EV.ft)&&EV.fc?new Set(EV.fc.F):null;for(let i=0;i<E.length;i++){const s=EV.S[i],on=s.a||s.ta;if(!on&&!sides?.has(i))continue;if(on)seen.push(i); // a shaded face can have sides that are not drawn yet: the strands an F-move is about to make
+  const{p,q:r}=E[i],ax=VX[p],ay=VY[p],bx=VX[r],by=VY[r],m=.36*hyp(ax-bx,ay-by);
   for(let e=0;e<2;e++){aim(i,e);for(let j=0;j<2;j++){const o=4*i+2*e+j,x=AIM[j]-D[o];if(!(Math.abs(x)>.004))D[o]=AIM[j];else{D[o]+=kh*x;EV.stir=true}}}
   const o=8*i;C[o]=ax;C[o+1]=ay;C[o+6]=bx;C[o+7]=by;for(let j=0;j<2;j++){const a=j?ay:ax,b=j?by:bx;C[o+2+j]=lerp(a+(b-a)/3,a+D[4*i+j]*m,q);C[o+4+j]=lerp(b+(a-b)/3,b+D[4*i+2+j]*m,q)}} // from the straight lattice line to the smooth curve
  draw(seen)}
